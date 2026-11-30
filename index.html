@@ -7,20 +7,18 @@
 <style>
 /* Layout idea: a newsroom ticker. Sticky filter bar, one dated column of entries, audience switch changes the summary depth. */
 :root{
-  --bg:#f4f6f8; --surface:#ffffff; --ink:#14212b; --muted:#5b6b78; --line:#d9e0e6;
-  --accent:#0b5c6b; --accent-ink:#ffffff; --accent-soft:#dff0f3;
-  --pro:#7a3b12; --pro-soft:#f6e6da;
+  --bg:#ffffff; --surface:#ffffff; --ink:#222222; --muted:#666666; --line:#e5e5e5;
+  --accent:#c62828; --accent-ink:#ffffff; --accent-soft:#fff0f0;
+  --pro:#c62828; --pro-soft:#fff0f0;
   --display:"Newsreader",Georgia,serif; --body:"Public Sans",system-ui,sans-serif;
   color-scheme:light;
 }
-@media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --bg:#0f1820; --surface:#16222c; --ink:#e7eef3; --muted:#9fb0bd; --line:#2a3a47;
     --accent:#5cc3d4; --accent-ink:#06222a; --accent-soft:#17353d;
     --pro:#f0b48c; --pro-soft:#3a2517; color-scheme:dark;
   }
 }
-:root[data-theme="dark"]{
   --bg:#0f1820; --surface:#16222c; --ink:#e7eef3; --muted:#9fb0bd; --line:#2a3a47;
   --accent:#5cc3d4; --accent-ink:#06222a; --accent-soft:#17353d;
   --pro:#f0b48c; --pro-soft:#3a2517; color-scheme:dark;
@@ -66,23 +64,82 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:13px}
 <div class="wrap">
   <header class="top">
     <h1 class="brand">Jurisflash</h1>
-    <p class="tag">Les actualités juridiques officielles au même endroit : textes, jurisprudence, droit européen, autorités. Expliquées simplement ou en détail, toujours avec leur source.</p>
+    <p class="tag">L'actualité juridique, en un seul endroit.</p>
+    <p class="presentation"> Jurisflash centralise les actualités juridiques issues de sources officielles et institutionnelles afin de
+    faciliter l'accès à l'information juridique et la veille des particuliers comme des professionnels du droit.</p>
   </header>
+/* Présentation principale */
+header.top {
+  text-align: center;
+  padding: 65px 20px 45px;
+  width: 100%;
+}
 
-  <div class="bar" role="region" aria-label="Filtres">
-    <div class="seg" role="group" aria-label="Public">
-      <button id="b-part" aria-pressed="true">Particuliers</button>
-      <button id="b-pro" class="pro" aria-pressed="false">Professionnels</button>
-    </div>
-    <input id="q" class="search" type="search" placeholder="Rechercher (bail, licenciement, RGPD…)" aria-label="Rechercher">
-    <div class="chips" id="themes" role="group" aria-label="Thèmes"></div>
-    <div class="chips" id="kinds" role="group" aria-label="Type de source"></div>
-  </div>
+.brand {
+  font-size: 58px; 
+  color: #c62828;
+  margin-bottom: 20px;
+}
+
+.tag {
+  font-size: 28px;
+  font-weight: 600;
+  max-width: none;
+  margin: 0 auto 15px;
+}
+
+  presentation {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 1000px;
+  margin: auto;
+  color: #555;
+}
+  <<nav class="main-tabs">
+  <button class="tab active" onclick="showTab('part')">
+    Particuliers
+  </button>
+
+  <button class="tab" onclick="showTab('pro')">
+    Professionnels
+  </button>
+
+  <button class="tab" onclick="showTab('search')">
+    <span>⌕</span> Recherche
+  </button>
+</nav>
+
+    
+/* 🟨 Apparence des onglets */
+.main-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: white;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.tab {
+  background: white;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.tab.active {
+  background: #c62828;
+  color: white;
+  border-color: #c62828;
+}
 
   <p class="count" id="count" aria-live="polite"></p>
   <main id="list"></main>
 
-  <footer>Information générale, pas un conseil juridique. Chaque entrée indique sa source et renvoie vers le texte original. Les résumés sont générés automatiquement et peuvent contenir des erreurs : seule la source fait foi. Données publiques réutilisées selon les conditions de leurs producteurs (Licence ouverte / Etalab 2.0 le cas échéant).<br><a href="mentions-legales.html">Mentions légales</a> · <a href="cgu.html">Conditions d’utilisation</a> · <a href="confidentialite.html">Politique de confidentialité</a></footer>
+  <footer>Information générale, ce site internet n'est pas un conseil juridique. Chaque entrée indique sa source et renvoie vers le texte original. Les résumés sont générés automatiquement et peuvent contenir des erreurs : seule la source fait foi. Données publiques réutilisées selon les conditions de leurs producteurs (Licence ouverte / Etalab 2.0 le cas échéant).<br><a href="mentions-legales.html">Mentions légales</a> · <a href="cgu.html">Conditions d’utilisation</a> · <a href="confidentialite.html">Politique de confidentialité</a></footer>
 </div>
 
 <script>
