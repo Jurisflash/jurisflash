@@ -1,1 +1,402 @@
-[]
+[
+  {
+    "d": "2026-11-30",
+    "s": "Conseil d'État",
+    "kind": "Actualités",
+    "t": "Prix de thèse 2027 en droit public : déposez votre candidature avant le 28 février !",
+    "th": "Autres",
+    "simple": "Le Conseil d'État lance un prix de thèse en droit public pour 2027. Les candidatures sont à déposer avant le 28 février ; le texte fourni ne détaille pas les modalités, il faut donc consulter la source originale.",
+    "pro": "Annonce d'un prix de thèse en droit public (édition 2027) organisé par le Conseil d'État, avec une date limite de dépôt des candidatures fixée au 28 février. L'extrait ne précise ni les conditions d'éligibilité, ni le règlement, ni la dotation : il convient de consulter la source originale avant toute candidature.",
+    "url": "http://www.conseil-etat.fr/actualites/prix-de-these-2027-en-droit-public-deposez-votre-candidature-avant-le-28-fevrier"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Conseil d'État",
+    "kind": "Actualités",
+    "t": "Séminaire à la Cour européenne des droits de l’homme",
+    "th": "Europe",
+    "simple": "Le titre indique un séminaire organisé à la Cour européenne des droits de l'homme, mais l'extrait fourni est vide, donc le contenu ne peut pas être résumé. Il faut consulter la source originale du Conseil d'État pour connaître les informations exactes.",
+    "pro": "L'extrait étant absent, aucune décision, règle ou position n'a pu être identifiée au-delà du titre (séminaire à la CEDH, source Conseil d'État) ; la synthèse doit être complétée après consultation de la source originale.",
+    "url": "http://www.conseil-etat.fr/actualites/seminaire-a-la-cour-europeenne-des-droits-de-l-homme2"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Assemblée nationale",
+    "kind": "Actualités",
+    "t": "Compte rendu de réunion n° 28 - Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
+    "th": "Autres",
+    "simple": "Cet extrait indique seulement qu'il s'agit du compte rendu n° 28 de la commission des lois de l'Assemblée nationale, sans précise de sujet ni de décision. Pour connaître le contenu des débats, il faut consulter le compte rendu original.",
+    "pro": "L'extrait ne contient que l'intitulé du compte rendu n° 28 de la commission des lois constitutionnelles, de la législation et de l'administration générale de la République, sans ordre du jour, texte examiné ni décision. Aucune analyse juridique n'est possible à partir de cette seule référence : il convient de consulter le compte rendu intégral sur le site de l'Assemblée nationale.",
+    "url": "https://www.assemblee-nationale.fr/17/cr-cloi/26-27/c2627028.asp"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Maintenir les pharmacies existantes dans les communes rurales - texte N° 200",
+    "th": "Santé",
+    "simple": "Une proposition de loi vise, d'après son intitulé, à maintenir les pharmacies existantes dans les communes rurales. Le texte n° 200, transmis au Sénat le 26 novembre 2026, ne précise pas ici ses modalités : il faut consulter le texte original sur le site du Sénat pour connaître les mesures concrètes.",
+    "pro": "Proposition de loi n° 200, transmise au Sénat le 26 novembre 2026, visant à maintenir les officines existantes dans les communes rurales ; l'extrait ne permet pas d'identifier les dispositifs proposés (critères, régime d'implantation ou de transfert, portée), ni son état d'avancement, et doit être vérifiée sur le texte original.",
+    "url": "http://www.senat.fr/leg/ppl26-200.html"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Mettre fin au devoir conjugal - texte de la commission N° 198",
+    "th": "Famille",
+    "simple": "Une proposition de loi vise à mettre fin au devoir conjugal, c'est-à-dire l'obligation supposée d'avoir des relations sexuelles avec son conjoint. L'extrait ne détaille pas le contenu précis du texte, il faut donc consulter le texte original sur le site du Sénat pour savoir ce qu'il prévoit concrètement.",
+    "pro": "Texte de commission n° 198 (déposé le 26 novembre 2026) relatif à une proposition de loi visant à mettre fin au devoir conjugal ; l'extrait ne précise ni les dispositions modifiées ni les articles visés, il convient donc de consulter le texte original sur senat.fr avant toute analyse.",
+    "url": "http://www.senat.fr/leg/ppl26-198.html"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Sécuriser la procédure de mainlevée des mesures de soins psychiatriques - texte N° 132",
+    "th": "Santé",
+    "simple": "Une proposition de loi déposée au Sénat vise à rendre plus sûre la procédure de levée des soins psychiatriques sans consentement pour les patients hospitalisés en unités pour malades difficiles. Le texte détaillé des modifications envisagées doit être vérifié dans la source originale.",
+    "pro": "Proposition de loi n° 132 (Sénat), déposée le 30 octobre 2026 par MM. Khalifé Khalifé et Mme Lauriane Josende, visant à sécuriser la procédure de mainlevée des mesures de soins psychiatriques sans consentement en unités pour malades difficiles (UMD). Le seul extrait disponible ne précise ni les dispositions modifiées ni le régime juridique proposé : il convient de consulter le texte intégral sur le site du Sénat avant toute analyse approfondie.",
+    "url": "http://www.senat.fr/leg/ppl26-132.html"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Sanctuariser la liberté des artistes - texte N° 169",
+    "th": "Autres",
+    "simple": "Cette proposition de loi du Sénat (texte n° 169) vise à mieux protéger la liberté des artistes de créer, diffuser et programmer leurs œuvres. Les détails des mesures prévues ne figurent pas dans l'extrait, il faut donc consulter le texte original.",
+    "pro": "Proposition de loi n° 169 déposée au Sénat par Mme Sylvie Robert et plusieurs collègues, visant à renforcer l'effectivité des libertés de création, de diffusion et de programmation artistiques et culturelles, la date de dépôt indiquée (12 novembre 2026) étant à vérifier sur la source originale. L'extrait ne précise ni dispositifs ni articles : il convient de consulter le texte intégral sur le site du Sénat avant toute analyse.",
+    "url": "http://www.senat.fr/leg/ppl26-169.html"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Diverses dispositions relatives à l'intégrité publique (PJL) - texte N° 163",
+    "th": "Autres",
+    "simple": "Le Premier ministre a déposé au Sénat, le 10 novembre 2026, un projet de loi portant diverses dispositions relatives à l'intégrité publique (texte n° 163). L'extrait ne détaille pas son contenu : il faut consulter le texte original pour connaître les mesures proposées.",
+    "pro": "Projet de loi gouvernemental (texte n° 163, déposé au Sénat le 10 novembre 2026) portant diverses dispositions relatives à l'intégrité publique ; l'extrait ne précise ni articles, ni dispositions, ni régime juridique visé, et la matière retenue (« Autres ») reste provisoire faute d'informations sur le contenu. Consulter le texte original sur le site du Sénat avant toute analyse.",
+    "url": "http://www.senat.fr/leg/pjl26-163.html"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Adapter la production de logements sociaux aux capacités des territoires - texte N° 39",
+    "th": "Logement",
+    "simple": "Une proposition de loi déposée au Sénat le 13 octobre 2026 vise à adapter les obligations de construction de logements sociaux à la situation réelle de chaque territoire. Le contenu précis des mesures n'figure pas dans l'extrait, il faut donc consulter le texte original.",
+    "pro": "Proposition de loi n° 39 (Sénat, déposée le 13 octobre 2026, auteure : Mme Alexandra Borchio Fontimp) visant à adapter les obligations de production de logements sociaux aux capacités réelles des territoires. L'extrait ne précise ni les dispositions visées, ni le régime juridique envisagé, ni son état d'avancement : toute analyse doit être vérifiée sur le texte original.",
+    "url": "http://www.senat.fr/leg/ppl26-039.html"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant - texte de la commission N° 142",
+    "th": "Travail",
+    "simple": "Une proposition de loi vise à moderniser et rééquilibrer le fonctionnement des titres-restaurant, avantage souvent remis aux salariés pour leurs repas. L'extrait ne détaille pas les mesures proposées : il faut consulter le texte original pour connaître les changements envisagés.",
+    "pro": "Texte de commission n° 142 déposé au Sénat le 3 novembre 2026, portant proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant ; l'extrait ne précise ni les dispositions visées, ni leur portée, ni leur date d'entrée en vigueur, qui doivent être vérifiées dans le texte original avant toute analyse.",
+    "url": "http://www.senat.fr/leg/ppl26-142.html"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Moderniser les modalités de vote pour les scrutins électoraux - texte N° 134",
+    "th": "Autres",
+    "simple": "Une proposition de loi déposée au Sénat vise à moderniser la manière de voter lors des élections et des référendums. Son contenu précis n'est pas détaillé dans l'extrait disponible : il faut consulter le texte original sur le site du Sénat pour connaître les mesures proposées.",
+    "pro": "Proposition de loi n° 134 déposée au Sénat par M. Éric Kerrouche, intitulée « visant à moderniser les modalités de vote pour les scrutins électoraux et les opérations référendaires », dont l'extrait ne détaille ni les dispositions ni le régime juridique envisagé ; le texte intégral doit être consulté avant toute analyse.",
+    "url": "http://www.senat.fr/leg/ppl26-134.html"
+  },
+  {
+    "d": "2026-11-30",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Sécurisation des immeubles - texte N° 110",
+    "th": "Logement",
+    "simple": "Une proposition de loi déposée au Sénat le 27 octobre 2026 vise à renforcer le financement par l'ANAH des travaux d'office que les petites communes exécutent pour sécuriser des immeubles menaçant ruine. L'extrait ne détaille pas le contenu précis du texte : il faut consulter la source originale pour en connaître les dispositions.",
+    "pro": "Proposition de loi n° 110 (M. Cédric Chevalier et plusieurs cosignataires), déposée au Sénat le 27 octobre 2026, visant à renforcer la prise en charge par l'ANAH du financement des travaux exécutés d'office par les petites communes pour la sécurisation des immeubles. L'extrait ne précise ni les articles modifiés ni le dispositif retenu ; son état d'avancement et sa portée effective doivent être vérifiés sur le site du Sénat.",
+    "url": "http://www.senat.fr/leg/ppl26-110.html"
+  },
+  {
+    "d": "2026-11-27",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "La décision en bref : décision n° 2026-1238 QPC du 27 novembre 2026",
+    "th": "Autres",
+    "simple": "Le texte fourni ne contient pas le contenu de la décision n° 2026-1238 QPC du 27 novembre 2026, donc aucun résumé fiable ne peut être rédigé. Il faut consulter la décision originale sur le site du Conseil constitutionnel.",
+    "pro": "L'extrait transmis est vide : seul l'intitulé de la décision n° 2026-1238 QPC du 27 novembre 2026 est disponible, sans question prioritaire de constitutionnalité, dispositions contestées ni motivation. La matière n'a donc pu être identifiée et aucune règle ne peut être dégagée ; il convient de consulter la décision originale avant toute analyse.",
+    "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1238-qpc-du-27-novembre-2026"
+  },
+  {
+    "d": "2026-11-27",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "La décision en bref : décision n° 2026-1236 QPC du 27 novembre 2026",
+    "th": "Autres",
+    "simple": "La source fournie ne contient pas le texte de la décision n° 2026-1236 QPC du 27 novembre 2026, de sorte que son objet ne peut pas être résumé. Il faut consulter la décision originale sur le site du Conseil constitutionnel.",
+    "pro": "L'extrait communiqué est vide : seul le titre de la décision n° 2026-1236 QPC du 27 novembre 2026 est disponible, sans indication sur la disposition contestée, le grief soulevé ni le sens de la décision. La matière concernée ne peut donc pas être déterminée avec certitude ; il convient de consulter la décision originale avant toute analyse.",
+    "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1236-qpc-du-27-novembre-2026"
+  },
+  {
+    "d": "2026-11-26",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-6578 AN du 27 novembre 2026",
+    "th": "Autres",
+    "simple": "Le contenu de cette décision n'est pas fourni : l'extrait est vide, il est donc impossible d'en résumer l'objet ou la portée. Il faut consulter la source originale sur le site du Conseil constitutionnel avant toute publication.",
+    "pro": "L'extrait de la décression n° 2026-6578 AN du 27 novembre 2026 étant vide, aucun motif, dispositif ni texte soumis au contrôle ne peut être identifié, et la matière ne peut être déterminée avec certitude. Il convient de consulter la décision originale, notamment la référence (le suffixe « AN » et la forme de la numérotation méritent vérification), avant toute analyse.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20266578AN.htm"
+  },
+  {
+    "d": "2026-11-26",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-6575 AN du 27 novembre 2026",
+    "th": "Autres",
+    "simple": "Le texte de la décision n'est pas fourni, donc son contenu ne peut pas être résumé. Il faut consulter la décision originale sur le site du Conseil constitutionnel pour en connaître l'objet et la portée.",
+    "pro": "L'extrait de la décision n° 2026-6575 AN du 27 novembre 2026 est absent : aucun motif, dispositif ni texte soumis au contrôle n'est disponible, et la matière n'a pas pu être identifiée avec certitude. La référence mérite d'être vérifiée auprès de la source officielle avant toute utilisation.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20266575AN.htm"
+  },
+  {
+    "d": "2026-11-26",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-6577 AN du 27 novembre 2026",
+    "th": "Autres",
+    "simple": "Les informations transmises ne permettent pas de résumer cette décision du Conseil constitutionnel : l'extrait est vide. Il faut consulter la décision originale pour connaître son objet et sa portée.",
+    "pro": "L'extrait fourni étant vide, aucun contenu juridique (objet du contrôle, dispositions examinées, motifs, dispositif) ne peut être restitué ; la référence « décision n° 2026-6577 AN du 27 novembre 2026 » doit être vérifiée sur le site du Conseil constitutionnel avant toute exploitation.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20266577AN.htm"
+  },
+  {
+    "d": "2026-11-26",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-6576 AN du 27 novembre 2026",
+    "th": "Autres",
+    "simple": "Les informations transmises ne permettent pas de résumer cette décision : l'extrait est vide et seuls le titre, le numéro et la date sont connus. Il faut consulter la source originale, sur le site du Conseil constitutionnel, pour connaître son contenu.",
+    "pro": "L'extrait étant absent, seuls le numéro (2026-6576 AN) et la date (27 novembre 2026) sont disponibles, sans motifs, dispositif ni texte soumis au contrôle, de sorte que la matière et la portée de la décision ne peuvent être déterminées. Il convient de consulter la décision originale sur le site du Conseil constitutionnel avant toute analyse ou publication, en vérifiant également l'existence et l'intitulé exacts de la décision.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20266576AN.htm"
+  },
+  {
+    "d": "2026-11-26",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-1236 QPC du 27 novembre 2026",
+    "th": "Autres",
+    "simple": "L'extrait de la décision n° 2026-1236 QPC du 27 novembre 2026 n'ayant pas été fourni, il n'est pas possible de résumer son contenu ni de savoir à quel domaine elle se rattache. Il faut consulter la décision originale sur le site du Conseil constitutionnel.",
+    "pro": "Le texte source (extrait) étant absent, aucune analyse de la QPC n° 2026-1236 (question posée, disposition contestée, motifs et dispositif) ne peut être établie ; la matière est donc classée « Autres » faute d'éléments. Il convient de consulter la décision originale sur le site du Conseil constitutionnel avant toute exploitation.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261236QPC.htm"
+  },
+  {
+    "d": "2026-11-26",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-1238 QPC du 27 novembre 2026",
+    "th": "Autres",
+    "simple": "Le texte de la décision n° 2026-1238 QPC du 27 novembre 2026 n'a pas été fourni, donc son contenu ne peut pas être résumé. Pour connaître la question posée et la réponse du Conseil constitutionnel, il faut consulter la source originale.",
+    "pro": "L'extrait de la décision n° 2026-1238 QPC du 27 novembre 2026 étant vide, aucune matière, question prioritaire de constitutionnalité, disposition contestée ni motif ne peut être identifié de manière fiable ; la classification « Autres » est retenue par défaut. Il convient de consulter la décision originale sur le site du Conseil constitutionnel avant toute analyse.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261238QPC.htm"
+  },
+  {
+    "d": "2026-11-25",
+    "s": "Assemblée nationale",
+    "kind": "Actualités",
+    "t": "N° 3387 - Proposition de loi, modifiée par le Sénat, visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+    "th": "Pénal",
+    "simple": "Une proposition de loi, modifiée par le Sénat, vise à mieux informer les victimes de violences sexistes et sexuelles lorsque leur agresseur est libéré et à renforcer leur protection. Le contenu précis des mesures n'est pas détaillé dans l'extrait disponible : il faut consulter le texte original.",
+    "pro": "Proposition de loi (n° 3387), en navette après modification par le Sénat, visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de l'agresseur ; l'extrait ne précise ni les dispositions retenues, ni les articles modifiés, ni leur date d'entrée en vigueur, qu'il convient donc de vérifier dans le texte original de l'Assemblée nationale avant toute analyse.",
+    "url": "https://www.assemblee-nationale.fr/17/propositions/pion3387.asp"
+  },
+  {
+    "d": "2026-11-25",
+    "s": "Assemblée nationale",
+    "kind": "Actualités",
+    "t": "Compte rendu de réunion n° 26 - Commission des lois constitutionnelles, de la législation et de l'administration générale de la République",
+    "th": "Autres",
+    "simple": "Le document fourni ne contient que l'intitulé d'un compte rendu de réunion (n° 26) de la commission des lois de l'Assemblée nationale, sans aucun détail sur les sujets traités. Il faut consulter le compte rendu original pour savoir ce qui a été discuté.",
+    "pro": "L'extrait se limite à l'intitulé du compte rendu n° 26 de la commission des lois constitutionnelles, de la législation et de l'administration générale de la République, sans contenu exploitable (textes examinés, amendements, décisions). Aucune conclusion juridique ne peut être tirée ; il convient de consulter le compte rendu original sur le site de l'Assemblée nationale.",
+    "url": "https://www.assemblee-nationale.fr/17/cr-cloi/26-27/c2627026.asp"
+  },
+  {
+    "d": "2026-11-24",
+    "s": "Conseil d'État",
+    "kind": "Jurisprudence",
+    "t": "Analyses du Conseil d’État du 1er au 15 novembre 2026",
+    "th": "Autres",
+    "simple": "L'extrait fourni est vide : seul le titre « Analyses du Conseil d'État du 1er au 15 novembre 2026 » est disponible, sans contenu juridique exploitable. Il est impossible de résumer une décision ; il faut consulter la source originale.",
+    "pro": "Aucun extrait exploitable n'a été transmis (seul le titre de la publication est fourni), si bien qu'aucune décision, aucun considérant ni aucun article ne peut être identifié. Il convient de consulter directement la source originale du Conseil d'État avant toute synthèse ou diffusion.",
+    "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-1er-au-15-novembre-2026"
+  },
+  {
+    "d": "2026-11-24",
+    "s": "Conseil d'État",
+    "kind": "Actualités",
+    "t": "Un mois, une juridiction : le tribunal administratif de Montreuil",
+    "th": "Autres",
+    "simple": "L'extrait fourni est vide, donc cette synthèse ne peut pas décrire le contenu de la présentation du tribunal administratif de Montreuil. Pour en savoir plus, il faut consulter la source originale publiée par le Conseil d'État.",
+    "pro": "Le texte source transmis ne comporte pas d'extrait exploitable : seul le titre (« Un mois, une juridiction : le tribunal administratif de Montreuil ») est disponible, de sorte qu'aucune matière, décision ou règle ne peut être identifiée avec certitude. Il convient de consulter la source originale du Conseil d'État avant toute exploitation.",
+    "url": "http://www.conseil-etat.fr/actualites/un-mois-une-juridiction-le-tribunal-administratif-de-montreuil2"
+  },
+  {
+    "d": "2026-11-24",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Audience délocalisée du Conseil constitutionnel au tribunal judiciaire de Bobigny le 24 novembre 2026 : discours d'ouverture de Richard Ferrand, Président du Conseil constitutionnel",
+    "th": "Autres",
+    "simple": "Le Conseil constitutionnel a tenu une audience hors de ses locaux, au tribunal judiciaire de Bobigny, le 24 novembre 2026, pour examiner une question prioritaire de constitutionnalité. Le communiqué ne précise pas le contenu des affaires examinées : il faut consulter la source originale pour connaître les sujets traités.",
+    "pro": "Communiqué annonçant la 14e audience délocalisée de QPC du Conseil constitutionnel au tribunal judiciaire de Bobigny (24 novembre 2026) et le discours d'ouverture de son président, Richard Ferrand. L'extrait ne mentionne ni les dispositions contestées, ni les moyens soulevés, ni de décision rendue : aucune règle juridique précise ne peut en être déduite, et il convient de consulter la source originale.",
+    "url": "https://www.conseil-constitutionnel.fr/actualites/audience-delocalisee-du-conseil-constitutionnel-au-tribunal-judiciaire-de-bobigny-le-24-novembre"
+  },
+  {
+    "d": "2026-11-24",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Le Conseil constitutionnel à Bobigny pour une nouvelle audience délocalisée de question prioritaire de constitutionnalité",
+    "th": "Autres",
+    "simple": "Le Conseil constitutionnel tiendra une audience publique au tribunal judiciaire de Bobigny le 24 novembre 2026, sa 14e audience délocalisée consacrée aux questions prioritaires de constitutionnalité. Le communiqué ne précise pas les affaires examinées : il faut consulter la source originale pour en savoir plus.",
+    "pro": "Le Conseil constitutionnel siégera le 24 novembre 2026 au tribunal judiciaire de Bobigny pour sa 14e audience délocalisée de QPC ; la source ne mentionne ni les dispositions contestées, ni les affaires inscrites au rôle, ni la matière concernée, qu'il convient de vérifier sur le site officiel du Conseil.",
+    "url": "https://www.conseil-constitutionnel.fr/actualites/le-conseil-constitutionnel-a-bobigny-pour-une-nouvelle-audience-delocalisee-de-question-prioritaire"
+  },
+  {
+    "d": "2026-11-24",
+    "s": "Assemblée nationale",
+    "kind": "Actualités",
+    "t": "N° 3509 - Proposition de loi de Mme Mereana Reid Arbelot visant à établir une priorité de mutation dans la fonction publique de l'État vers la Polynésie française",
+    "th": "Travail",
+    "simple": "Cette proposition de loi, déposée à l'Assemblée nationale, vise à donner une priorité de mutation vers la Polynésie française aux agents de la fonction publique de l'État. Le texte complet n'étant pas fourni, ses conditions précises ne peuvent pas être détaillées ici : il faut consulter la source originale.",
+    "pro": "Proposition de loi n° 3509, déposée par Mme Mereana Reid Arbelot, visant à instaurer une priorité de mutation au sein de la fonction publique de l'État vers la Polynésie française. L'extrait ne précise ni le dispositif retenu, ni les bénéficiaires, ni les conditions d'application, ni le stade de la procédure : toute analyse de fond suppose de consulter le texte et l'exposé des motifs sur le site de l'Assemblée nationale.",
+    "url": "https://www.assemblee-nationale.fr/17/propositions/pion3509.asp"
+  },
+  {
+    "d": "2026-11-24",
+    "s": "Assemblée nationale",
+    "kind": "Actualités",
+    "t": "N° 3500 - Proposition de loi de M. Éric Michoux autorisant l'utilisation de lanceurs de marquage à ADN synthétique par les forces de l'ordre",
+    "th": "Pénal",
+    "simple": "Une proposition de loi déposée par M. Éric Michoux (n° 3500) vise à autoriser les forces de l'ordre à utiliser des lanceurs de marquage à ADN synthétique. Le texte intégral, qui précise les conditions et la portée de cette mesure, n'est pas fourni ici : il faut consulter la source originale de l'Assemblée nationale.",
+    "pro": "Proposition de loi n° 3500 (déposée par M. Éric Michoux) tendant à autoriser l'usage de lanceurs de marquage à ADN synthétique par les forces de l'ordre ; seul l'intitulé étant disponible, les conditions d'emploi, le cadre de contrôle et l'éventuel régime juridique envisagé ne peuvent être précisés, et il convient de consulter le texte et l'exposé des motifs sur le site de l'Assemblée nationale avant toute analyse.",
+    "url": "https://www.assemblee-nationale.fr/17/propositions/pion3500.asp"
+  },
+  {
+    "d": "2026-11-23",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Audience délocalisée au tribunal judiciaire de Bobigny",
+    "th": "Autres",
+    "simple": "Le Conseil constitutionnel annonce une audience délocalisée, la 14e de ce type, tenue au tribunal judiciaire de Bobigny. L'extrait ne précise ni le sujet examiné ni la décision rendue, il faut donc consulter la source originale pour connaître le contenu de l'audience.",
+    "pro": "L'extrait se limite à un message d'accueil annonçant la 14e audience délocalisée du Conseil constitutionnel au tribunal judiciaire de Bobigny, sans indiquer la question prioritaire de constitutionnalité ou le contrôle examinés, ni les textes concernés. Consulter la source originale avant toute exploitation juridique.",
+    "url": "https://www.conseil-constitutionnel.fr/actualites/audience-delocalisee-au-tribunal-judiciaire-de-bobigny"
+  },
+  {
+    "d": "2026-11-20",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "La décision en bref : décision n° 2026-1234 QPC du 20 novembre 2026",
+    "th": "Autres",
+    "simple": "L'extrait de la décision n° 2026-1234 QPC du 20 novembre 2026 est vide, donc son contenu ne peut pas être résumé. Il faut consulter la décision originale sur le site du Conseil constitutionnel.",
+    "pro": "L'extrait fourni ne contient aucun élément exploitable (titre seul, sans motifs ni dispositif), de sorte que la matière et la portée de la décision n° 2026-1234 QPC ne peuvent pas être établies ici ; il convient de consulter le texte intégral de la décision original avant toute analyse.",
+    "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1234-qpc-du-20-novembre-2026"
+  },
+  {
+    "d": "2026-11-20",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "La décision en bref : décision n° 2026-1233 QPC du 20 novembre 2026",
+    "th": "Autres",
+    "simple": "Les informations transmises ne permettent pas de résumer cette décision du Conseil constitutionnel (n° 2026-1233 QPC du 20 novembre 2026). Pour connaître son contenu, il faut consulter la source originale.",
+    "pro": "L'extrait fourni étant vide, aucun élément de fond (question prioritaire de constitutionnalité, disposition contrôlée, griefs, dispositif) ne peut être analysé ; la matière retenue est donc à défaut « Autres ». Il convient de consulter le texte intégral de la décision sur le site du Conseil constitutionnel avant toute exploitation.",
+    "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1233-qpc-du-20-novembre-2026"
+  },
+  {
+    "d": "2026-11-19",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-1234 QPC du 20 novembre 2026",
+    "th": "Autres",
+    "simple": "Le texte de la décision n° 2026-1234 QPC du 20 novembre 2026 n'a pas été fourni, donc son contenu ne peut pas être résumé. Pour connaître la portée de cette décision, il faut consulter la source originale du Conseil constitutionnel.",
+    "pro": "Extrait absent : aucune motivation, question prioritaire de constitutionnalité ni dispositif n'étant disponibles, la matière ne peut être identifiée avec certitude (classement « Autres » par défaut). Il convient de consulter la décision originale sur le site du Conseil constitutionnel avant toute analyse.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261234QPC.htm"
+  },
+  {
+    "d": "2026-11-17",
+    "s": "Conseil d'État",
+    "kind": "Jurisprudence",
+    "t": "Analyses du Tribunal des conflits d’octobre 2026",
+    "th": "Autres",
+    "simple": "Le texte fourni ne contient pas d'extrait exploitable : impossible de savoir quelle décision du Tribunal des conflits est concernée. Pour en comprendre la portée, consultez la source originale sur le site du Conseil d'État.",
+    "pro": "L'extrait communiqué étant vide, aucune analyse de la décision du Tribunal des conflits (octobre 2026) ne peut être faite à partir de ce seul titre ; la matière, les faits, le raisonnement et la portée restent non vérifiés. Il convient de consulter la source originale du Conseil d'État avant toute exploitation.",
+    "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-tribunal-des-conflits-d-octobre-2026"
+  },
+  {
+    "d": "2026-11-16",
+    "s": "Conseil d'État",
+    "kind": "Jurisprudence",
+    "t": "Analyses du Conseil d'État du 16 au 31 octobre 2026",
+    "th": "Autres",
+    "simple": "Le texte fourni ne contient pas de contenu exploitable : seul le titre de la publication du Conseil d'État (analyses du 16 au 31 octobre 2026) est indiqué. Il faut consulter la source originale pour connaître les décisions concernées.",
+    "pro": "Aucun extrait n'étant fourni, aucune décision, aucun considérant ni aucun texte applicable ne peut être identifié ; la matière n'a pu être déterminée avec certitude. Il convient de se reporter à la publication originale du Conseil d'État avant toute exploitation juridique.",
+    "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-16-au-31-octobre-2026"
+  },
+  {
+    "d": "2026-11-16",
+    "s": "Conseil d'État",
+    "kind": "Actualités",
+    "t": "Le Conseil d'Etat ouvre un nouveau cycle de conférences sur « Les politiques publiques face aux drogues »",
+    "th": "Santé",
+    "simple": "Le Conseil d'État annonce l'ouverture d'un cycle de conférences sur les politiques publiques face aux drogues. Le texte transmis ne donne pas le détail des contenus, des intervenants ni des dates : pour en savoir plus, consultez la source originale.",
+    "pro": "Le communiqué du Conseil d'État annonce seulement l'ouverture d'un nouveau cycle de conférences intitulé « Les politiques publiques face aux drogues », sans extrait exploitable ni précision sur le programme ou les éventuelles réformes évoquées. Le thème « Santé » est retenu à titre indicatif, faute d'éléments suffisants ; il convient de consulter la source originale avant toute exploitation juridique.",
+    "url": "http://www.conseil-etat.fr/actualites/le-conseil-d-etat-ouvre-un-nouveau-cycle-de-conferences-sur-les-politiques-publiques-face-aux-drogues"
+  },
+  {
+    "d": "2026-11-13",
+    "s": "Justice Gouv",
+    "kind": "Actualités",
+    "t": "Semaine de la justice restaurative 2026 : découvrez le programme",
+    "th": "Pénal",
+    "simple": "Du 16 au 22 novembre 2026, une semaine internationale consacrée à la justice restaurative est organisée, avec des événements dans toute la France pour les professionnels et le grand public. Le texte source ne détaille pas le contenu de ces événements ; il faut consulter la source originale pour le programme.",
+    "pro": "L'extrait annonce la semaine internationale de la justice restaurative (16 au 22 novembre 2026) et des événements en France à destination des professionnels et du grand public, sans préciser de dispositif juridique, de règle ou de texte applicable. Pour le programme détaillé et les éventuelles évolutions normatives, il convient de consulter la source originale (Justice Gouv).",
+    "url": "https://www.justice.gouv.fr/actualites/actualite/semaine-justice-restaurative-2026-decouvrez-programme"
+  },
+  {
+    "d": "2026-11-13",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "La décision en bref : décision n° 2026-1232 QPC du 13 novembre 2026",
+    "th": "Autres",
+    "simple": "L'extrait fourni est vide, donc le contenu de la décision n° 2026-1232 QPC du 13 novembre 2026 ne peut pas être résumé. Il faut consulter la décision originale sur le site du Conseil constitutionnel.",
+    "pro": "L'extrait transmis ne comporte aucun élément sur le dispositif, les motifs ni les normes contrôlées de la décision n° 2026-1232 QPC du 13 novembre 2026, de sorte que la matière et la portée de la décision ne peuvent être déterminées ; il convient de se reporter à la décision originale publiée par le Conseil constitutionnel avant toute analyse.",
+    "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1232-qpc-du-13-novembre-2026"
+  },
+  {
+    "d": "2026-11-13",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-1232 QPC du 13 novembre 2026",
+    "th": "Autres",
+    "simple": "Le texte de la décision n° 2026-1232 QPC du 13 novembre 2026 n'est pas fourni, donc son contenu ne peut pas être résumé. Il faut consulter la décision originale sur le site du Conseil constitutionnel pour en connaître la portée.",
+    "pro": "L'extrait de la décision n° 2026-1232 QPC du 13 novembre 2026 étant vide, la matière, les dispositions contestées et le sens du dispositif ne peuvent être identifiés ; toute analyse exige de consulter la décision originale sur le site du Conseil constitutionnel.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261232QPC.htm"
+  },
+  {
+    "d": "2026-11-12",
+    "s": "Conseil d'État",
+    "kind": "Avis",
+    "t": "Avis sur un projet de loi organique portant diverses dispositions relatives à l’intégrité publique et un projet de loi portant diverses disposition...",
+    "th": "Autres",
+    "simple": "Le Conseil d'État a rendu un avis sur deux projets de loi, l'un organique et l'autre ordinaire, portant diverses dispositions relatives à l'intégrité publique. L'extrait fourni étant incomplet, son contenu précis ne peut pas être détaillé ici : il faut consulter la source originale.",
+    "pro": "Avis du Conseil d'État sur un projet de loi organique et un projet de loi ordinaire portant diverses dispositions relatives à l'intégrité publique ; l'extrait disponible ne permet pas d'identifier les dispositions, les observations ni les recommandations formulées, qu'il convient de vérifier dans le texte intégral de l'avis.",
+    "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-organique-portant-diverses-dispositions-relatives-a-l-integrite-publique-et-un-projet-de-loi-portant-diverses-disposition"
+  },
+  {
+    "d": "2026-11-12",
+    "s": "Conseil d'État",
+    "kind": "Avis",
+    "t": "Avis sur un projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, énergétique,...",
+    "th": "Europe",
+    "simple": "Le Conseil d'État a rendu un avis sur un projet de loi qui vise à adapter le droit français au droit de l'Union européenne dans plusieurs domaines (économique, financier, énergétique, etc.). L'extrait fourni étant vide et le titre tronqué, il faut consulter la source originale pour connaître les mesures précises.",
+    "pro": "Avis du Conseil d'État sur un projet de loi d'adaptation au droit de l'Union européenne en matière économique, financière et énergétique, dont le titre est tronqué et l'extrait absent. Les dispositions, articles et observations juridiques ne peuvent pas être détaillés à partir de ces seules informations : il convient de consulter l'avis original avant toute analyse.",
+    "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-portant-diverses-dispositions-d-adaptation-au-droit-de-l-union-europeenne-en-matiere-economique-financiere-energetique"
+  }
+]
