@@ -512,3 +512,251 @@ footer {
     gap: 18px;
   }
 }
+
+/* LES ESSENTIELS DU DROIT */
+
+.essentials-page {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 45px 0 80px;
+}
+
+.essentials-intro {
+  max-width: 760px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.essentials-intro h1,
+.essential-category-header h1,
+.essential-detail h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.15;
+  margin: 12px 0 18px;
+  color: #25282d;
+}
+
+.essentials-intro > p:last-child,
+.essential-category-header > p:last-child {
+  color: #62666d;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+.eyebrow {
+  color: #b3262d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.essentials-breadcrumb {
+  margin-bottom: 30px;
+  font-size: 13px;
+  color: #777;
+}
+
+.essentials-breadcrumb a {
+  color: #555;
+  text-decoration: none;
+}
+
+.essentials-breadcrumb a:hover {
+  color: #b3262d;
+}
+
+.essentials-section-heading {
+  margin: 35px 0 22px;
+}
+
+.essentials-section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.essentials-section-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.essentials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.essential-theme {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  padding: 25px;
+  color: #25282d;
+  text-decoration: none;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  transition: border-color 0.2s ease;
+}
+
+.essential-theme:hover {
+  border-color: #b3262d;
+}
+
+.essential-theme-number {
+  color: #b3262d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.essential-theme h3,
+.essential-article h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin: 15px 0 10px;
+}
+
+.essential-theme p,
+.essential-article p {
+  color: #686c72;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.essential-theme-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 20px;
+  color: #b3262d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.essential-category-header {
+  padding: 15px 0 30px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.essential-back {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: #b3262d;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.essential-articles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.essential-article {
+  display: block;
+  padding: 25px;
+  border: 1px solid #e5e5e5;
+  color: #25282d;
+  text-decoration: none;
+}
+
+.essential-article:hover {
+  border-color: #b3262d;
+}
+
+.essential-article-date,
+.essential-date {
+  color: #888;
+  font-size: 12px;
+}
+
+.essential-read {
+  display: inline-block;
+  margin-top: 18px;
+  color: #b3262d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.essential-detail {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.essential-detail h1 {
+  margin-top: 15px;
+}
+
+.essential-subtitle {
+  color: #666;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.essential-date {
+  margin: 20px 0 40px;
+}
+
+.essential-reading {
+  margin: 35px 0;
+  line-height: 1.8;
+  color: #34383d;
+}
+
+.essential-reading h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  margin-bottom: 18px;
+  color: #25282d;
+}
+
+.essential-reading p {
+  margin: 0 0 16px;
+}
+
+.essential-reading li {
+  margin-bottom: 10px;
+}
+
+.essential-reading a {
+  color: #b3262d;
+}
+
+.essential-disclaimer {
+  margin-top: 45px;
+  padding: 18px;
+  background: #f7f7f7;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.essential-empty {
+  padding: 35px 20px;
+  text-align: center;
+  border: 1px solid #e5e5e5;
+  color: #666;
+  line-height: 1.7;
+}
+
+.essential-empty a {
+  color: #b3262d;
+}
+
+@media (max-width: 650px) {
+  .essentials-grid,
+  .essential-articles {
+    grid-template-columns: 1fr;
+  }
+
+  .essentials-page {
+    padding-top: 30px;
+  }
+
+  .essential-theme {
+    min-height: 160px;
+  }
+}
