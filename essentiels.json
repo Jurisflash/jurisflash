@@ -1,0 +1,86 @@
+
+{
+  "themes": [
+    {
+      "id": "droit-civil",
+      "nom": "Droit civil",
+      "description": "Contrats, responsabilité civile, obligations, preuve et prescription."
+    },
+    {
+      "id": "droit-famille",
+      "nom": "Droit de la famille",
+      "description": "Mariage, divorce, PACS, filiation, autorité parentale et successions."
+    },
+    {
+      "id": "droit-affaires",
+      "nom": "Droit des affaires",
+      "description": "Sociétés, dirigeants, contrats commerciaux et fonds de commerce."
+    },
+    {
+      "id": "entreprises-difficulte",
+      "nom": "Entreprises en difficulté",
+      "description": "Prévention, sauvegarde, redressement et liquidation judiciaires."
+    },
+    {
+      "id": "droit-travail",
+      "nom": "Droit du travail",
+      "description": "Contrat de travail, licenciement, rémunération et relations professionnelles."
+    },
+    {
+      "id": "droit-penal",
+      "nom": "Droit pénal",
+      "description": "Infractions, responsabilité pénale, sanctions et procédure pénale."
+    },
+    {
+      "id": "droit-immobilier",
+      "nom": "Droit immobilier",
+      "description": "Baux, loyers, copropriété, vente et propriété immobilière."
+    },
+    {
+      "id": "droit-consommation",
+      "nom": "Droit de la consommation",
+      "description": "Garanties, rétractation, crédit et protection du consommateur."
+    },
+    {
+      "id": "droit-fiscal",
+      "nom": "Droit fiscal",
+      "description": "Impôts, TVA, fiscalité des entreprises et contrôle fiscal."
+    },
+    {
+      "id": "droit-europeen",
+      "nom": "Droit européen",
+      "description": "Union européenne, directives, règlements et jurisprudence européenne."
+    }
+  ],
+  "fiches": [
+    {
+      "id": "cessation-paiements",
+      "theme": "entreprises-difficulte",
+      "titre": "Comprendre la cessation des paiements",
+      "sous_titre": "Définition, critères et conséquences",
+      "date": "2026-12-01",
+      "particulier": [
+        "Une entreprise est en cessation des paiements lorsqu'elle ne peut plus régler ses dettes arrivées à échéance avec l'argent et les ressources immédiatement disponibles.",
+        "Cette situation ne signifie pas automatiquement que l'entreprise doit fermer. Des procédures peuvent permettre de traiter ses difficultés et, dans certains cas, de poursuivre son activité."
+      ],
+      "professionnel": [
+        "L'article L. 631-1 du Code de commerce définit l'état de cessation des paiements comme l'impossibilité de faire face au passif exigible avec l'actif disponible.",
+        "L'analyse suppose notamment d'identifier le passif exigible et l'actif disponible à la date considérée. Les réserves de crédit et moratoires dont bénéficie effectivement le débiteur doivent également être pris en compte."
+      ],
+      "points": [
+        "Le passif exigible correspond aux dettes certaines, liquides et exigibles.",
+        "L'actif disponible correspond aux ressources immédiatement mobilisables.",
+        "La date de cessation des paiements peut être déterminante pour l'ouverture d'une procédure collective."
+      ],
+      "references": [
+        "Article L. 631-1 du Code de commerce"
+      ],
+      "sources": [
+        {
+          "nom": "Légifrance",
+          "url": "https://www.legifrance.gouv.fr/search/all?query=article%20L631-1%20code%20de%20commerce"
+        }
+      ]
+    }
+  ]
+}
