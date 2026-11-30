@@ -16,17 +16,22 @@ from anthropic import Anthropic
 #    Avant d'ajouter une source, lisez ses conditions de réutilisation
 #    (page "mentions légales" ou "réutilisation des données").
 FEEDS = [
-    ("Légifrance", "Textes officiels", "COLLEZ_ICI_L_URL_DU_FLUX_RSS"),
-    ("Cour de cassation", "Jurisprudence", "COLLEZ_ICI_L_URL_DU_FLUX_RSS"),
-    ("Conseil d'État", "Jurisprudence", "COLLEZ_ICI_L_URL_DU_FLUX_RSS"),
-    ("Conseil constitutionnel", "Jurisprudence", "COLLEZ_ICI_L_URL_DU_FLUX_RSS"),
-    ("Eur-Lex", "Droit européen", "COLLEZ_ICI_L_URL_DU_FLUX_RSS"),
-    ("CNIL", "Autorités", "COLLEZ_ICI_L_URL_DU_FLUX_RSS"),
+    ("Justice Gouv", "Actualités", "https://www.justice.gouv.fr/rss/actualites-evenements"),
+    ("Conseil d'État", "Jurisprudence", "https://www.conseil-etat.fr/rss/analyses-de-jurisprudence-rss"),
+    ("Conseil d'État – Actualités ", "Actualité", "https://www.conseil-etat.fr/rss/actualites-rss"),
+    ("Conseil d'État – avis", "Actualités", "https://www.conseil-etat.fr/rss/avis-rss"),
+    ("Conseil constitutionnel", "Droit constitutionnel", "https://www.conseil-constitutionnel.fr/flux/rss.xml"),
+    ("Assemblée nationale – commission des lois", "Actualités", "https://www2.assemblee-nationale.fr/feeds/detail/ID_59051/(type)/instance"),
+    ("Sénat", "Actualités", "https://www.senat.fr/rss/textes.rss"),
+    ("Sénat", "Actualités", "https://www.senat.fr/rss/rapports.rss"),
+    ("Défenseur des droits", "Actualités", "https://www.defenseurdesdroits.fr/rss.xml"),
+    ("Sénat – Logement et urbanisme", "Actualités", "https://www.senat.fr/themes/rss/therss16.rss"),
+    ("BOFiP", "Droit fiscal", "https://bofip.impots.gouv.fr/bofip/ext/rss.xml?actualites=1&publications=1&maxR=10&maxJ=14"),
 ]
-ALLOWED_KINDS = {"Textes officiels", "Jurisprudence", "Droit européen", "Autorités"}
+ALLOWED_KINDS = {"Textes officiels", "Jurisprudence","Actualités", "Avis", "Droit constitutionnel", "Autorités"}
 
-THEMES = ["Logement", "Travail", "Famille", "Consommation", "Impôts",
-          "Numérique", "Santé", "Pénal", "Entreprises", "Europe", "Autre"]
+THEMES = ["Logement", "Immobilier", "Travail", "Famille", "Consommation", "Impôts",
+          "Numérique", "Santé", "Pénal", "Entreprises", "Europe", "Autres"]
 MODEL = "claude-haiku-5-5"
 DAYS = 21          # ignorer les articles plus vieux
 MAX_NEW = 40       # limite de nouveaux articles résumés par exécution
@@ -60,7 +65,7 @@ compare aucun juge. Fais 1 phrase courte par résumé (20 mots maximum)."""
                                messages=[{"role": "user", "content": prompt}])
     data = json.loads(re.search(r"\{.*\}", r.content[0].text, re.S).group(0))
     if data.get("theme") not in THEMES:
-        data["theme"] = "Autre"
+        data["theme"] = "Autres"
     return data
 
 
