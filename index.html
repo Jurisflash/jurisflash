@@ -1,208 +1,103 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jurisflash</title>
-<style>
-/* Layout idea: a newsroom ticker. Sticky filter bar, one dated column of entries, audience switch changes the summary depth. */
-:root{
-  --bg:#ffffff; --surface:#ffffff; --ink:#222222; --muted:#666666; --line:#e5e5e5;
-  --accent:#c62828; --accent-ink:#ffffff; --accent-soft:#fff0f0;
-  --pro:#c62828; --pro-soft:#fff0f0;
-  --display:"Newsreader",Georgia,serif; --body:"Public Sans",system-ui,sans-serif;
-  color-scheme:light;
-}
-  :root:not([data-theme="light"]){
-    --bg:#0f1820; --surface:#16222c; --ink:#e7eef3; --muted:#9fb0bd; --line:#2a3a47;
-    --accent:#5cc3d4; --accent-ink:#06222a; --accent-soft:#17353d;
-    --pro:#f0b48c; --pro-soft:#3a2517; color-scheme:dark;
-  }
-}
-  --bg:#0f1820; --surface:#16222c; --ink:#e7eef3; --muted:#9fb0bd; --line:#2a3a47;
-  --accent:#5cc3d4; --accent-ink:#06222a; --accent-soft:#17353d;
-  --pro:#f0b48c; --pro-soft:#3a2517; color-scheme:dark;
-}
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body)}
-a{color:inherit}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-header.top{padding:28px 0 16px}
-.brand{font:600 32px/1.1 var(--display);letter-spacing:-.01em;margin:0}
-.tag{color:var(--muted);margin:6px 0 0;max-width:52ch}
-.demo{margin:16px 0 0;padding:10px 12px;border:1px dashed var(--line);border-radius:8px;color:var(--muted);font-size:14px;background:var(--surface)}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line)}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
-.seg button{font:500 15px var(--body);padding:9px 8px;border:0;border-radius:7px;background:transparent;color:var(--muted);cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
-.seg button.pro[aria-pressed="true"]{background:var(--pro);color:var(--surface)}
-.search{width:100%;margin-top:10px;padding:10px 12px;font:400 16px var(--body);border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
-.chips{display:flex;gap:6px;margin-top:10px;overflow-x:auto;padding-bottom:4px}
-.chip{flex:none;font:500 14px var(--body);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
-button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.count{color:var(--muted);font-size:14px;margin:16px 0 4px}
-.day{font:600 13px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 8px;font-variant-numeric:tabular-nums}
-.item{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:14px 16px;margin-bottom:10px}
-.item.off{border-left-color:var(--muted)}
-.meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--muted);align-items:center}
-.pill{padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600}
-.pill.o{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
-.item h3{font:600 20px/1.25 var(--display);margin:6px 0 6px;text-wrap:balance}
-.item p{margin:0;max-width:65ch}
-.pro-box{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--pro-soft);font-size:14.5px}
-.pro-box b{color:var(--pro)}
-.src{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--accent)}
-.empty{padding:30px 0;color:var(--muted)}
-.from{margin:10px 0 0;font-size:14px;color:var(--muted)}
-.from .src{margin:0}
-footer{padding:30px 0 50px;color:var(--muted);font-size:13px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jurisflash rassemble l'actualité juridique issue de sources officielles et institutionnelles.">
+  <title>Jurisflash — L'actualité juridique</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <h1 class="brand">Jurisflash</h1>
-    <p class="tag">L'actualité juridique, en un seul endroit.</p>
-    <p class="presentation"> Jurisflash centralise les actualités juridiques issues de sources officielles et institutionnelles afin de
-    faciliter l'accès à l'information juridique et la veille des particuliers comme des professionnels du droit.</p>
+  <header class="header">
+    <div class="topbar">La veille juridique par les sources officielles</div>
+    <div class="masthead">
+      <a class="logo" href="index.html">Jurisflash<span>.</span></a>
+      <p>L'actualité du droit, clairement.</p>
+      <button id="search-toggle" class="search-toggle" aria-label="Rechercher">⌕</button>
+    </div>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <button data-audience="part" class="active">Particuliers</button>
+      <button data-audience="pro">Professionnels</button>
+      <a href="#actualites">Actualités</a>
+      <a href="#apropos">À propos</a>
+    </nav>
   </header>
-/* Présentation principale */
-header.top {
-  text-align: center;
-  padding: 65px 20px 45px;
-  width: 100%;
-}
 
-.brand {
-  font-size: 58px; 
-  color: #c62828;
-  margin-bottom: 20px;
-}
+  <main>
+    <section id="search-panel" hidden>
+      <input id="search-input" type="search" placeholder="Rechercher une actualité...">
+      <button id="clear-search">Effacer</button>
+    </section>
 
-.tag {
-  font-size: 28px;
-  font-weight: 600;
-  max-width: none;
-  margin: 0 auto 15px;
-}
+    <section class="intro">
+      <div>
+        <span class="eyebrow">LE FIL DE L'ACTUALITÉ</span>
+        <h1>Comprendre ce qui change en droit.</h1>
+      </div>
+      <p>Les dernières publications juridiques officielles, réunies au même endroit.</p>
+    </section>
 
-  presentation {
-  font-size: 18px;
-  line-height: 1.8;
-  max-width: 1000px;
-  margin: auto;
-  color: #555;
-}
-  <<nav class="main-tabs">
-  <button class="tab active" onclick="showTab('part')">
-    Particuliers
-  </button>
+    <section class="featured-layout">
+      <article class="featured">
+        <span class="eyebrow">À LA UNE</span>
+        <div id="featured-content">Chargement des publications...</div>
+      </article>
+      <aside class="latest">
+        <h2>Dernières publications</h2>
+        <div id="latest-list"></div>
+      </aside>
+    </section>
 
-  <button class="tab" onclick="showTab('pro')">
-    Professionnels
-  </button>
+    <section id="actualites" class="news-section">
+      <div class="section-title">
+        <div>
+          <span class="eyebrow">POUR SUIVRE L'ESSENTIEL</span>
+          <h2>Les actualités juridiques</h2>
+        </div>
+        <span id="count"></span>
+      </div>
 
-  <button class="tab" onclick="showTab('search')">
-    <span>⌕</span> Recherche
-  </button>
-</nav>
+      <div class="filters">
+        <span>Par matière</span>
+        <div id="themes"></div>
+      </div>
 
-    
-/* 🟨 Apparence des onglets */
-.main-tabs {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  background: white;
-  padding: 15px;
-  border-bottom: 1px solid #eee;
-}
+      <div class="filters">
+        <span>Par publication</span>
+        <div id="kinds"></div>
+      </div>
 
-.tab {
-  background: white;
-  color: #333;
-  border: 1px solid #ddd;
-  padding: 12px 25px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 16px;
-}
+      <div id="list" aria-live="polite">
+        Chargement des actualités...
+      </div>
+    </section>
 
-.tab.active {
-  background: #c62828;
-  color: white;
-  border-color: #c62828;
-}
+    <section id="apropos" class="about">
+      <div>
+        <span class="eyebrow">À PROPOS DE JURISFLASH</span>
+        <h2>Le droit, sans perdre le fil.</h2>
+      </div>
+      <p>Jurisflash centralise les actualités juridiques issues de sources officielles et institutionnelles. La plateforme facilite la veille des professionnels du droit et rend l'information juridique plus accessible aux particuliers grâce à deux niveaux de lecture.</p>
+    </section>
+  </main>
 
-  <p class="count" id="count" aria-live="polite"></p>
-  <main id="list"></main>
-
-  <footer>Information générale, ce site internet n'est pas un conseil juridique. Chaque entrée indique sa source et renvoie vers le texte original. Les résumés sont générés automatiquement et peuvent contenir des erreurs : seule la source fait foi. Données publiques réutilisées selon les conditions de leurs producteurs (Licence ouverte / Etalab 2.0 le cas échéant).<br><a href="mentions-legales.html">Mentions légales</a> · <a href="cgu.html">Conditions d’utilisation</a> · <a href="confidentialite.html">Politique de confidentialité</a></footer>
-</div>
-
-<script>
-const state = {aud:"part", theme:"Tous", kind:"Tous", q:""};
-let ITEMS = [];
-const $ = id => document.getElementById(id);
-function chips(host, values, key){
-  host.innerHTML = "";
-  values.forEach(v=>{
-    const b = document.createElement("button");
-    b.className = "chip"; b.textContent = v;
-    b.setAttribute("aria-pressed", state[key]===v);
-    b.onclick = ()=>{ state[key]=v; chips(host, values, key); render(); };
-    host.appendChild(b);
-  });
-}
-function fmt(d){
-  return new Date(d+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
-}
-function esc(s){ return String(s||"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
-const OFFICIAL = ["Textes officiels","Droit européen","Jurisprudence"];
-function render(){
-  const q = state.q.trim().toLowerCase();
-  const rows = ITEMS.filter(i=>{
-    if(state.theme!=="Tous" && i.th!==state.theme) return false;
-    if(state.kind!=="Tous" && i.kind!==state.kind) return false;
-    if(q && !(i.t+" "+i.simple+" "+i.pro+" "+i.s).toLowerCase().includes(q)) return false;
-    return true;
-  }).sort((a,b)=> b.d.localeCompare(a.d));
-  $("count").textContent = rows.length + (rows.length>1?" entrées":" entrée");
-  if(!rows.length){ $("list").innerHTML = '<p class="empty">Aucune entrée ne correspond. Essayez un autre mot ou retirez un filtre.</p>'; return; }
-  let html = "", last = "";
-  rows.forEach(i=>{
-    if(i.d!==last){ html += '<div class="day">'+fmt(i.d)+'</div>'; last = i.d; }
-    const official = OFFICIAL.includes(i.kind);
-    const safe = /^https?:\/\//.test(i.url) ? i.url : "#";
-    html += '<article class="item'+(official?'':' off')+'">'
-      + '<div class="meta"><span class="pill'+(official?'':' o')+'">'+esc(i.kind)+'</span><span>'+esc(i.s)+'</span><span>·</span><span>'+esc(i.th)+'</span></div>'
-      + '<h3>'+esc(i.t)+'</h3>'
-      + '<p>'+esc(i.simple)+'</p>'
-      + (state.aud==="pro" ? '<div class="pro-box"><b>Lecture professionnelle.</b> '+esc(i.pro)+'</div>' : '')
-      + '<p class="from">Source : <b>'+esc(i.s)+'</b> · publié le '+esc(new Date(i.d+"T12:00:00").toLocaleDateString("fr-FR"))+' · <a class="src" href="'+esc(safe)+'" target="_blank" rel="noopener">Lire le texte original</a></p>'
-      + '</article>';
-  });
-  $("list").innerHTML = html;
-}
-function setAud(a){
-  state.aud = a;
-  $("b-part").setAttribute("aria-pressed", a==="part");
-  $("b-pro").setAttribute("aria-pressed", a==="pro");
-  render();
-}
-$("b-part").onclick = ()=>setAud("part");
-$("b-pro").onclick = ()=>setAud("pro");
-$("q").addEventListener("input", e=>{ state.q = e.target.value; render(); });
-
-fetch("items.json").then(r=>r.json()).then(data=>{
-  ITEMS = data;
-  chips($("themes"), ["Tous", ...new Set(ITEMS.map(i=>i.th))], "theme");
-  chips($("kinds"), ["Tous", ...new Set(ITEMS.map(i=>i.kind))], "kind");
-  if(!ITEMS.length){ $("count").textContent = ""; $("list").innerHTML = '<p class="empty">Aucune actualité pour le moment. La première mise à jour automatique arrive bientôt.</p>'; return; }
-  render();
-}).catch(()=>{ $("list").innerHTML = '<p class="empty">Impossible de charger les actualités. Réessayez plus tard.</p>'; });
-</script>
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a class="logo footer-logo" href="index.html">Jurisflash<span>.</span></a>
+        <p>La veille juridique par les sources officielles.</p>
+      </div>
+      <p>Les synthèses proposées sont informatives et ne constituent pas une consultation juridique. Consultez toujours la publication d'origine.</p>
+      <div class="footer-links">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cgu.html">Conditions d'utilisation</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mailto:jurisflash@outlook.fr">Contact</a>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Jurisflash</div>
+  </footer>
 </body>
 </html>
