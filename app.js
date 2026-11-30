@@ -1,165 +1,191 @@
-const state = {
-  audience: "part",
-  theme: "Tous",
-  kind: "Tous",
-  query: ""
-};
+"""Collecte les flux RSS juridiques, crée des synthèses et met à jour items.json."""
 
-let ITEMS = [];
-const $ = (id) => document.getElementById(id);
-const THEMES = [
-  "Tous", "Famille", "Travail", "Logement", "Immobilier",
-  "Consommation", "ImpÃ´ts", "NumÃ©rique", "SantÃ©", "PÃ©nal",
-  "Entreprises", "Europe", "Autres"
-];
+import datetime as dt
+import html
+import json
+import os
+import re
+import time
 
-function escapeHTML(value) {
-  return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-  })[char]);
+import feedparser
+from anthropic import Anthropic
+
+# SOURCES : les URL sont reprises de la configuration communiquée.
+# Vérifiez individuellement que chaque adresse renvoie toujours un flux RSS valide.
+# N'ajoutez que des sources officielles ou institutionnelles et vérifiez leurs conditions de réutilisation.
+FEEDS = [
+    ("Justice Gouv", "Actualités", "https://www.justice.gouv.fr/rss/actualites-evenements"),
+    ("Conseil d'État – Jurisprudence", "Jurisprudence", "https://www.conseil-etat.fr/rss/analyses-de-jurisprudence-rss"),
+    ("Conseil d'État – Actualités", "Actualités", "https://www.conseil-etat.fr/rss/actualites-rss"),
+    ("Conseil d'État – Avis", "Avis", "https://www.conseil-etat.fr/rss/avis-rss"),
+    ("Conseil constitutionnel", "Droit constitutionnel", "https://www.conseil-constitutionnel.fr/flux/rss.xml"),
+    ("Assemblée nationale – Commission des lois", "Actualités", "https://www2.assemblee-nationale.fr/feeds/detail/ID_59051/(type)/instance"),
+    ("Sénat – Textes", "Textes officiels", "https://www.senat.fr/rss/textes.rss"),
+    ("Sénat – Rapports", "Actualités", "https://www.senat.fr/rss/rapports.rss"),
+    ("Défenseur des droits", "Actualités", "https://www.defenseurdesdroits.fr/rss.xml"),
+    ("Sénat – Logement et urbanisme", "Actualités", "https://www.senat.fr/themes/rss/therss16.rss"),
+    ("BOFiP", "Droit fiscal", "https://bofip.impots.gouv.fr/bofip/ext/rss.xml?actualites=1&publications=1&maxR=10&maxJ=14"),
+]
+
+ALLOWED_KINDS = {
+    "Textes officiels",
+    "Jurisprudence",
+    "Actualités",
+    "Avis",
+    "Droit constitutionnel",
+    "Droit fiscal",
+    "Autorités",
 }
 
-function formatDate(value, options = {}) {
-  const date = new Date(`${value}T12:00:00`);
-  if (Number.isNaN(date.getTime())) return "";
-  return date.toLocaleDateString("fr-FR", options);
-}
+THEMES = [
+    "Logement", "Immobilier", "Travail", "Famille", "Consommation",
+    "Impôts", "Numérique", "Santé", "Pénal", "Entreprises", "Europe", "Autres"
+]
 
-function filteredItems() {
-  const query = state.query.trim().toLocaleLowerCase("fr");
-  return ITEMS.filter((item) => {
-    if (state.theme !== "Tous" && item.th !== state.theme) return false;
-    if (state.kind !== "Tous" && item.kind !== state.kind) return false;
-    if (query) {
-      const searchable = [item.t, item.simple, item.pro, item.s, item.th, item.kind]
-        .join(" ").toLocaleLowerCase("fr");
-      if (!searchable.includes(query)) return false;
-    }
-    return true;
-  }).sort((a, b) => String(b.d).localeCompare(String(a.d)));
-}
+# Vous pouvez remplacer le modèle via la variable ANTHROPIC_MODEL dans GitHub Actions.
+MODEL = os.getenv("ANTHROPIC_MODEL") or "claude-haiku-5-5"
+DAYS = 21
+MAX_NEW = 40
+MAX_KEEP = 400
+OUT = "items.json"
 
-function renderChips(containerId, values, stateKey) {
-  const host = $(containerId);
-  host.innerHTML = "";
-  values.forEach((value) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "chip";
-    button.textContent = value;
-    button.setAttribute("aria-pressed", String(state[stateKey] === value));
-    button.addEventListener("click", () => {
-      state[stateKey] = value;
-      render();
-    });
-    host.appendChild(button);
-  });
-}
+client = Anthropic()  # utilise ANTHROPIC_API_KEY fourni par l'environnement
 
-function renderFeatured() {
-  const host = $("featured-content");
-  const latest = [...ITEMS].sort((a, b) => String(b.d).localeCompare(String(a.d)))[0];
 
-  if (!latest) {
-    host.innerHTML = '<p class="muted">Aucune actualitÃ© nâ€™est encore disponible. La rubrique sera alimentÃ©e lors de la premiÃ¨re collecte.</p>';
-    return;
-  }
+def clean(value):
+    """Retire les balises HTML et normalise les espaces."""
+    value = re.sub(r"<[^>]+>", " ", value or "")
+    return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
-  const summary = state.audience === "pro" ? latest.pro : latest.simple;
-  const safeUrl = /^https?:\/\//i.test(latest.url || "") ? latest.url : "";
-  host.innerHTML = `
-    <h3 class="featured-title">${escapeHTML(latest.t)}</h3>
-    <p class="featured-summary">${escapeHTML(summary || "Consultez la source dâ€™origine pour prendre connaissance de cette publication.")}</p>
-    <div class="featured-meta">${escapeHTML(latest.s)} Â· ${escapeHTML(formatDate(latest.d))} Â· ${escapeHTML(latest.th)}</div>
-    ${safeUrl ? `<a href="${escapeHTML(safeUrl)}" target="_blank" rel="noopener noreferrer">Consulter la source officielle</a>` : ""}
-  `;
-}
 
-function renderArticles() {
-  const host = $("list");
-  const rows = filteredItems();
-  $("count").textContent = `${rows.length} ${rows.length > 1 ? "actualitÃ©s" : "actualitÃ©"}`;
+def parse_json_response(raw):
+    """Extrait et valide l'objet JSON renvoyé par le modèle."""
+    match = re.search(r"\{.*\}", raw, re.S)
+    if not match:
+        raise ValueError("La réponse du modèle ne contient pas d'objet JSON.")
+    data = json.loads(match.group(0))
+    if not isinstance(data, dict):
+        raise ValueError("La réponse du modèle n'est pas un objet JSON.")
+    if data.get("theme") not in THEMES:
+        data["theme"] = "Autres"
+    data["simple"] = clean(data.get("simple", ""))
+    data["pro"] = clean(data.get("pro", ""))
+    return data
 
-  if (!rows.length) {
-    host.innerHTML = '<p class="empty">Aucune actualitÃ© ne correspond Ã  ces critÃ¨res. Modifiez votre recherche ou retirez un filtre.</p>';
-    return;
-  }
 
-  let previousDay = "";
-  let output = "";
+def enrich(title, snippet, source):
+    prompt = f"""Tu rédiges des synthèses pour Jurisflash, une plateforme française de veille juridique.
 
-  rows.forEach((item) => {
-    if (item.d !== previousDay) {
-      output += `<h3 class="day-heading">${escapeHTML(formatDate(item.d, { weekday: "long", day: "numeric", month: "long", year: "numeric" }))}</h3>`;
-      previousDay = item.d;
-    }
+Source : {source}
+Titre : {title}
+Extrait : {snippet[:1200]}
 
-    const summary = state.audience === "pro" ? item.pro : item.simple;
-    const safeUrl = /^https?:\/\//i.test(item.url || "") ? item.url : "";
+Réponds uniquement par un objet JSON valide contenant :
+- "theme" : un seul choix parmi {THEMES}
+- "simple" : une synthèse accessible à un particulier, en une ou deux phrases
+- "pro" : une synthèse destinée à un professionnel du droit, en une ou deux phrases, précisant si possible l'enjeu juridique ou la portée de la publication
 
-    output += `
-      <article class="article">
-        <div class="article-meta">
-          <span class="article-tag">${escapeHTML(item.kind)}</span>
-          <span>${escapeHTML(item.th)}</span>
-          <span>${escapeHTML(item.s)}</span>
-        </div>
-        <h3>${escapeHTML(item.t)}</h3>
-        <p>${escapeHTML(summary || "RÃ©sumÃ© indisponible. Consultez la publication dâ€™origine.")}</p>
-        <a class="source-link" href="${safeUrl ? escapeHTML(safeUrl) : "#"}" ${safeUrl ? 'target="_blank" rel="noopener noreferrer"' : ""}>Consulter la source dâ€™origine</a>
-      </article>
-    `;
-  });
+Règles impératives :
+- Emploie un vocabulaire juridique précis, mais compréhensible.
+- Reformule avec tes propres mots.
+- N'invente aucun fait absent du titre ou de l'extrait.
+- Ne présente pas une hypothèse comme une règle établie.
+- Ne donne pas de conseil juridique personnalisé.
+- Si l'extrait est insuffisant, indique que la source doit être consultée pour connaître le contenu exact.
+- Ne cite pas de données personnelles inutiles.
+"""
+    response = client.messages.create(
+        model=MODEL,
+        max_tokens=600,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    text_parts = [
+        block.text for block in response.content
+        if getattr(block, "type", None) == "text"
+    ]
+    if not text_parts:
+        raise ValueError("Aucun texte reçu du modèle.")
+    return parse_json_response("\n".join(text_parts))
 
-  host.innerHTML = output;
-}
 
-function render() {
-  renderChips("themes", THEMES, "theme");
-  const kinds = ["Tous", ...new Set(ITEMS.map((item) => item.kind).filter(Boolean).sort())];
-  renderChips("kinds", kinds, "kind");
-  renderFeatured();
-  renderArticles();
-}
+def load_items():
+    try:
+        with open(OUT, encoding="utf-8") as file:
+            data = json.load(file)
+        return data if isinstance(data, list) else []
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
 
-document.querySelectorAll("[data-audience]").forEach((button) => {
-  button.addEventListener("click", () => {
-    state.audience = button.dataset.audience;
-    document.querySelectorAll("[data-audience]").forEach((tab) => {
-      const active = tab.dataset.audience === state.audience;
-      tab.classList.toggle("active", active);
-      tab.setAttribute("aria-pressed", String(active));
-    });
-    render();
-  });
-});
 
-$("search-toggle").addEventListener("click", () => {
-  const panel = $("search-panel");
-  const willOpen = panel.hidden;
-  panel.hidden = !willOpen;
-  $("search-toggle").setAttribute("aria-expanded", String(willOpen));
-  if (willOpen) $("search-input").focus();
-});
+def entry_date(entry):
+    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+    if parsed:
+        return dt.date(*parsed[:3])
+    return dt.date.today()
 
-$("search-input").addEventListener("input", (event) => {
-  state.query = event.target.value;
-  renderArticles();
-});
 
-fetch("items.json")
-  .then((response) => {
-    if (!response.ok) throw new Error(`Erreur HTTP ${response.status}`);
-    return response.json();
-  })
-  .then((data) => {
-    if (!Array.isArray(data)) throw new Error("Le fichier items.json doit contenir une liste.");
-    ITEMS = data;
-    render();
-  })
-  .catch((error) => {
-    console.error("Chargement des actualitÃ©s impossible :", error);
-    $("featured-content").innerHTML = '<p class="muted">Les actualitÃ©s ne sont pas disponibles pour le moment.</p>';
-    $("list").innerHTML = '<p class="empty">Impossible de charger les actualitÃ©s. VÃ©rifiez le fichier items.json puis rÃ©essayez.</p>';
-    $("count").textContent = "";
-  });
+def main():
+    items = load_items()
+    known = {item.get("url") for item in items if item.get("url")}
+    cutoff = dt.date.today() - dt.timedelta(days=DAYS)
+    new_count = 0
+
+    for name, kind, url in FEEDS:
+        if not url or url.startswith("COLLEZ") or kind not in ALLOWED_KINDS:
+            continue
+
+        feed = feedparser.parse(url)
+        if getattr(feed, "bozo", False):
+            print(f"Flux potentiellement incorrect : {name} — {getattr(feed, 'bozo_exception', '')}")
+
+        for entry in feed.entries:
+            if new_count >= MAX_NEW:
+                break
+
+            link = entry.get("link", "")
+            if not link or link in known:
+                continue
+
+            day = entry_date(entry)
+            if day < cutoff:
+                continue
+
+            title = clean(entry.get("title", ""))
+            snippet = clean(entry.get("summary", "") or entry.get("description", ""))
+            if not title:
+                continue
+
+            try:
+                info = enrich(title, snippet, name)
+            except Exception as error:
+                print("Résumé impossible :", title[:80], error)
+                continue
+
+            items.append({
+                "d": day.isoformat(),
+                "s": name,
+                "kind": kind,
+                "t": title,
+                "th": info["theme"],
+                "simple": info["simple"],
+                "pro": info["pro"],
+                "url": link,
+            })
+            known.add(link)
+            new_count += 1
+            time.sleep(0.3)
+
+        if new_count >= MAX_NEW:
+            break
+
+    items.sort(key=lambda item: item.get("d", ""), reverse=True)
+    items = items[:MAX_KEEP]
+
+    with open(OUT, "w", encoding="utf-8") as file:
+        json.dump(items, file, ensure_ascii=False, indent=2)
+
+    print(f"{new_count} nouvel(aux) article(s), {len(items)} au total.")
+
+
+if __name__ == "__main__":
+    main()
