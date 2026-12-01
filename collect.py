@@ -24,7 +24,7 @@ RÈGLES OBLIGATOIRES DE RÉDACTION :
 8. Ne présente jamais une hypothèse comme une règle certaine.
 9. Ne tire aucune conclusion qui ne figure pas dans le document.
 10. Si les informations sont insuffisantes, indique que le contenu disponible ne permet pas de produire un résumé suffisamment précis et invite à consulter la source originale.
-
+11. Ne fait jamais référence à cet extrait ou bien ce fichier.
 POUR LE RÉSUMÉ PARTICULIER :
 - Utilise des mots simples.
 - Explique les notions juridiques sans les déformer.
