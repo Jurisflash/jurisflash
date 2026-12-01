@@ -1,3 +1,4 @@
+
 const state = {
   audience: "part",
   theme: "Tous",
@@ -8,9 +9,19 @@ const state = {
 let ITEMS = [];
 
 const THEMES = [
-  "Tous", "Logement", "Travail", "Famille", "Consommation",
-  "Impôts", "Numérique", "Santé", "Pénal", "Entreprises",
-  "Europe", "Autres"
+  "Tous",
+  "Logement",
+  "Travail",
+  "Famille",
+  "Consommation",
+  "Impôts",
+  "Numérique",
+  "Santé",
+  "Pénal",
+  "Droit des Entreprises en Difficulté",
+  "Entreprises",
+  "Europe",
+  "Autres"
 ];
 
 const $ = id => document.getElementById(id);
@@ -98,7 +109,7 @@ function renderFeatured() {
     ${url ? `
       <a class="source-link" href="${escapeHTML(url)}"
          target="_blank" rel="noopener noreferrer">
-        Consulter la publication d'origine ↗
+        Consulter la publication d'origine
       </a>
     ` : ""}
   `;
@@ -118,9 +129,13 @@ function renderLatest() {
 
     return `
       <div class="latest-item">
-        <small>${escapeHTML(formatDate(item.d, {
-          day: "numeric", month: "short"
-        }))} · ${escapeHTML(item.th)}</small>
+        <small>
+          ${escapeHTML(formatDate(item.d, {
+            day: "numeric",
+            month: "short"
+          }))}
+          · ${escapeHTML(item.th)}
+        </small>
         <a href="${escapeHTML(url || "#actualites")}"
            ${url ? 'target="_blank" rel="noopener noreferrer"' : ""}>
           ${escapeHTML(item.t)}
@@ -159,7 +174,8 @@ function renderArticles() {
     `${items.length} publication${items.length > 1 ? "s" : ""}`;
 
   if (!items.length) {
-    host.innerHTML = '<p class="empty">Aucune publication ne correspond à votre recherche.</p>';
+    host.innerHTML =
+      '<p class="empty">Aucune publication ne correspond à votre recherche.</p>';
     return;
   }
 
@@ -183,13 +199,6 @@ function renderArticles() {
 
     const url = safeUrl(item.url);
 
-    const proBlock = state.audience === "pro" && item.pro ? `
-      <div class="pro-reading">
-        <strong>Lecture professionnelle</strong>
-        <p>${escapeHTML(item.pro)}</p>
-      </div>
-    ` : "";
-
     html += `
       <article class="article">
         <div class="article-side">
@@ -201,13 +210,13 @@ function renderArticles() {
         <div>
           <h3>${escapeHTML(item.t)}</h3>
           <p>${escapeHTML(summary(item) || "Résumé indisponible.")}</p>
-          ${proBlock}
+
           ${url ? `
             <a class="source-link"
                href="${escapeHTML(url)}"
                target="_blank"
                rel="noopener noreferrer">
-              Consulter la source d'origine ↗
+              Consulter la source d'origine
             </a>
           ` : ""}
         </div>
@@ -268,9 +277,12 @@ $("clear-search").addEventListener("click", () => {
 
 $("year").textContent = new Date().getFullYear();
 
-fetch("items.json")
+// Évite de conserver une ancienne version de items.json en cache.
+fetch("items.json?v=" + Date.now())
   .then(response => {
-    if (!response.ok) throw new Error("Impossible de charger items.json");
+    if (!response.ok) {
+      throw new Error("Impossible de charger items.json");
+    }
     return response.json();
   })
   .then(data => {
