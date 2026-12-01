@@ -1,3 +1,4 @@
+import datetime as dt
 import html
 import json
 import os
@@ -21,14 +22,23 @@ FEEDS = [
     ("Conseil constitutionnel – QPC", "Décisions", "https://qpc360.conseil-constitutionnel.fr/rss/decisions"),
     ("Conseil constitutionnel – Actualités QPC", "Actualités", "https://qpc360.conseil-constitutionnel.fr/rss/actualites"),
     ("Défenseur des droits", "Actualités", "https://www.defenseurdesdroits.fr/rss.xml"),
-    ("CNAJM ", "Actualités", "https://www.cnajmj.fr/feed/"),
+    ("CNAJM", "Actualités", "https://www.cnajmj.fr/feed/"),
     ("BOFiP", "Actualités", "https://bofip.impots.gouv.fr/bofip/ext/rss.xml?actualites=1&publications=1&maxR=10&maxJ=14"),
 ]
 
 THEMES = [
-    "Logement", "Travail", "Famille", "Consommation",
-    "Impôts", "Numérique", "Santé", "Pénal","Droit des Entreprises en Difficulté"
-    "Entreprises", "Europe", "Autres"
+    "Logement",
+    "Travail",
+    "Famille",
+    "Consommation",
+    "Impôts",
+    "Numérique",
+    "Santé",
+    "Pénal",
+    "Droit des Entreprises en Difficulté",
+    "Entreprises",
+    "Europe",
+    "Autres"
 ]
 
 MODEL = os.getenv("ANTHROPIC_MODEL", "claude-haiku-5-5")
@@ -64,6 +74,7 @@ def parse_response(raw):
         "simple": clean(data.get("simple", "")),
         "pro": clean(data.get("pro", ""))
     }
+
 
 def enrich(title, snippet, source):
     prompt = f"""
@@ -111,6 +122,7 @@ Les deux résumés doivent être fidèles à la publication originale.
     )
 
     return parse_response(text)
+
 
 def load_items():
     try:
@@ -206,4 +218,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-    return parse_response(text)
