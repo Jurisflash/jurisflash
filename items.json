@@ -1,5 +1,45 @@
 [
   {
+    "d": "2026-12-13",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Résilience des infrastructures critiques et renforcement de la cybersécurité - texte de la commission N° 267",
+    "th": "Numérique",
+    "simple": "Le document indiqué est un projet de loi sur la résilience des infrastructures critiques et le renforcement de la cybersécurité. Il s'agit du texte de la commission n° 267, déposé le 10 décembre 2026. La source ne détaille pas le contenu des mesures proposées, donc cette synthèse ne peut pas les décrire. Pour connaître les dispositions précises, il est recommandé de consulter le texte original sur le site du Sénat.",
+    "pro": "La source identifie un projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, dans sa version « texte de la commission n° 267 », déposé le 10 décembre 2026. L'extrait ne comporte ni exposé des motifs, ni dispositions, ni références d'articles ou de textes en vigueur. Les modifications envisagées ne peuvent donc pas être précisées à partir de cette seule information. Il convient de se reporter au texte intégral de la commission n° 267 publié par le Sénat pour en analyser le contenu juridique.",
+    "url": "http://www.senat.fr/leg/pjl26-267.html"
+  },
+  {
+    "d": "2026-12-13",
+    "s": "Sénat",
+    "kind": "Rapports",
+    "t": "Relance et décentralisation du logement - rapport n° 227",
+    "th": "Logement",
+    "simple": "Le document est un rapport du Sénat, n° 227, rédigé par deux élues au nom de la commission mixte paritaire, une commission composée de sénateurs et de députés. Il porte sur un projet de loi visant la relance et la décentralisation du logement, daté du 3 décembre 2026. Les informations disponibles ne permettent pas de connaître le contenu détaillé des mesures proposées. Pour en savoir plus, il est recommandé de consulter le rapport original sur le site du Sénat.",
+    "pro": "Rapport n° 227 déposé au nom de la commission mixte paritaire par Mme Amel Gacquerre, sénatrice, et Mme Annaïg Le Meur, députée, sur le projet de loi visant la relance et la décentralisation du logement (document daté du 3 décembre 2026). L'extrait disponible ne reprend ni le dispositif du texte ni les articles concernés, et aucune référence juridique n'y figure. Le contenu des mesures relatives à la relance et à la décentralisation du logement ne peut donc pas être précisé à partir de cette seule source. Il convient de se reporter au rapport original pour l'analyse complète des dispositions.",
+    "url": "http://www.senat.fr/rap/l26-227/l26-227.html"
+  },
+  {
+    "d": "2026-12-13",
+    "s": "Sénat",
+    "kind": "Rapports",
+    "t": "Quelles valeurs en 2050 ? Les valeurs dans le champ social - rapport d'information n° 733",
+    "th": "Autres",
+    "simple": "Ce document est un rapport d'information du Sénat, n° 733, rédigé par MM. Pierre Barros, Bernard Fialaire et Khalifé Khalifé au nom de la Délégation sénatoriale à la prospective. Il porte sur les valeurs dans le champ social, à l'horizon 2050, et a été publié le 11 juin 2026. L'extrait fourni ne contient que le titre et les auteurs, sans le contenu détaillé. Pour connaître les analyses et les conclusions du rapport, il est donc recommandé de consulter le texte original sur le site du Sénat.",
+    "pro": "Rapport d'information n° 733 du Sénat, établi au nom de la Délégation sénatoriale à la prospective par MM. Pierre Barros, Bernard Fialaire et Khalifé Khalifé, publié le 11 juin 2026 et intitulé « Quelles valeurs en 2050 ? Les valeurs dans le champ social ». L'extrait disponible se limite à l'intitulé, aux auteurs et à la date, sans développement sur le fond, les constats ni les éventuelles propositions. Aucune référence juridique n'étant mentionnée dans la source, aucune analyse normative ne peut être restituée à ce stade. Il convient de se reporter au rapport intégral sur le site du Sénat.",
+    "url": "http://www.senat.fr/notice-rapport/2025/r25-733-notice.html"
+  },
+  {
+    "d": "2026-12-13",
+    "s": "BOFiP",
+    "kind": "Actualités",
+    "t": "IF - Taxe foncière sur les propriétés bâties - Champ d’application et territorialité - Propriétés imposables - Constructions proprement dites",
+    "th": "Impôts",
+    "simple": "Ce document de l'administration fiscale (BOFiP) traite de la taxe foncière sur les propriétés bâties. Il porte sur les constructions considérées comme imposables à cette taxe. La source fournie ne contient que son titre, son identifiant (BOI-IF-TFB-10-10-10) et sa date de publication (09/12/2026). Son contenu détaillé ne figure pas dans l'extrait transmis : pour connaître les règles précises, il faut consulter le texte original sur le site du BOFiP.",
+    "pro": "La publication BOI-IF-TFB-10-10-10 du BOFiP, datée du 09/12/2026, relève de la taxe foncière sur les propriétés bâties (TFB) et traite de son champ d'application et de sa territorialité, dans sa rubrique consacrée aux propriétés imposables et aux constructions proprement dites. L'extrait transmis se limite au titre et à l'identifiant, sans développement sur les critères, les exclusions ou les décisions visées. Aucune référence légale ou jurisprudentielle n'étant reproduite dans la source fournie, la présente synthèse ne peut ni les détailler ni les commenter. Il est recommandé de se reporter à la publication originale du BOFiP pour en vérifier le contenu complet.",
+    "url": "https://bofip.impots.gouv.fr/bofip/117-PGP.html/identifiant=BOI-IF-TFB-10-10-10-20261209"
+  },
+  {
     "d": "2026-12-12",
     "s": "Sénat",
     "kind": "Textes officiels",
@@ -230,6 +270,26 @@
     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19184?xtor=RSS-111"
   },
   {
+    "d": "2026-12-10",
+    "s": "Conseil constitutionnel",
+    "kind": "Actualités",
+    "t": "Décision n° 2026-1240 QPC du 10 décembre 2026",
+    "th": "Autres",
+    "simple": "Le document transmis indique seulement le numéro et la date de la décision du Conseil constitutionnel (n° 2026-1240 QPC du 10 décembre 2026). Le texte de la décision n'est pas inclus, donc son contenu ne peut pas être résumé. Pour connaître le sujet et la portée de cette décision, il faut consulter la publication originale sur le site du Conseil constitutionnel.",
+    "pro": "La source transmise se limite à l'intitulé de la décision n° 2026-1240 QPC du 10 décembre 2026, sans extrait ni motivation. Aucune question de droit, aucun article de loi ni aucun dispositif contrôlé ne peut être identifié à partir de ces seules informations. La matière concernée n'étant pas déterminable, le thème retenu est « Autres ». Il convient de se reporter à la décision originale publiée par le Conseil constitutionnel pour en analyser le dispositif et les motifs.",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261240QPC.htm"
+  },
+  {
+    "d": "2026-12-10",
+    "s": "Service-Public – Particuliers",
+    "kind": "Actualités",
+    "t": "Extension de l'aide aux entreprises sinistrées suite aux violences urbaines",
+    "th": "Entreprises",
+    "simple": "Le Gouvernement a élargi les conditions d'accès à une aide exceptionnelle destinée aux entreprises sinistrées à la suite de violences urbaines. Cette aide avait été créée par un décret du 27 octobre 2026. L'extrait ne précise ni le détail de cet élargissement ni les conditions d'éligibilité. Pour plus de précisions, il est recommandé de consulter la publication originale du service Service-Public.",
+    "pro": "Le Gouvernement a élargi le champ d'application de l'aide exceptionnelle instituée par le décret du 27 octobre 2026, au bénéfice des entreprises sinistrées à la suite de violences urbaines. L'extrait ne précise ni les nouvelles catégories de bénéficiaires, ni les montants, ni les modalités de mise en œuvre de cet élargissement. Les dispositions applicables doivent être vérifiées dans le texte du décret et dans la publication originale de Service-Public.",
+    "url": "https://entreprendre.service-public.gouv.fr/actualites/A19185?xtor=RSS-111"
+  },
+  {
     "d": "2026-12-09",
     "s": "Conseil d'État",
     "kind": "Jurisprudence",
@@ -298,6 +358,16 @@
     "simple": "À l'approche de Noël, Service-Public rappelle que des règles encadrent les cadeaux d'entreprise reçus par les salariés. Le court extrait disponible ne détaille toutefois pas ces règles. Pour connaître leur contenu précis, il est recommandé de consulter la publication originale sur Service-Public.fr.",
     "pro": "La publication Service-Public (rubrique Particuliers), intitulée « Cadeaux d'entreprise : quelles sont les règles applicables ? », annonce un rappel des règles applicables aux cadeaux d'entreprise dont peuvent bénéficier les salariés, à l'approche des fêtes de fin d'année. L'extrait fourni ne précise ni les conditions, ni les seuils, ni les régimes applicables, et ne contient aucune référence juridique. Il convient donc de consulter la publication originale pour une analyse complète du dispositif.",
     "url": "https://entreprendre.service-public.gouv.fr/actualites/A17879?xtor=RSS-111"
+  },
+  {
+    "d": "2026-12-09",
+    "s": "Service-Public – Particuliers",
+    "kind": "Actualités",
+    "t": "Un nouveau simulateur pour convertir facilement ses kilowatts en chevaux fiscaux",
+    "th": "Impôts",
+    "simple": "Un simulateur gratuit, disponible sur Service Public, permet de convertir la puissance d'un moteur de kilowatts (kW) en chevaux fiscaux (CV). Il est utile pour connaître la puissance fiscale d'un véhicule électrique avant son achat ou son immatriculation. Pour plus de détails, consultez la publication originale sur Service Public.",
+    "pro": "Service-Public annonce la mise à disposition gratuite, sur son site, d'un simulateur de conversion de la puissance motrice exprimée en kilowatts (kW) en chevaux fiscaux (CV). L'outil vise les véhicules électriques, avant l'achat ou l'immatriculation. La publication ne précise ni la méthode de calcul ni les textes juridiques applicables ; il convient de se reporter à la source originale pour ces éléments.",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19180?xtor=RSS-111"
   },
   {
     "d": "2026-12-08",
@@ -488,6 +558,16 @@
     "simple": "Ce document est une proposition de loi déposée par M. Raphaël Arnault, intitulée « visant à garantir les libertés associatives ». L'extrait fourni ne contient que le titre, donc son contenu détaillé ne peut pas être résumé avec certitude. Pour connaître les mesures proposées, il est recommandé de consulter le texte original sur le site de l'Assemblée nationale.",
     "pro": "Proposition de loi n° 3572 de M. Raphaël Arnault, visant à garantir les libertés associatives, publiée par l'Assemblée nationale. L'extrait transmis se limite au titre et ne comprend ni exposé des motifs, ni dispositif, ni référence juridique, de sorte que la portée des dispositions proposées ne peut être précisée. Il convient de se reporter à la source originale pour analyser le contenu du texte.",
     "url": "https://www.assemblee-nationale.fr/17/propositions/pion3572.asp"
+  },
+  {
+    "d": "2026-12-08",
+    "s": "Assemblée nationale",
+    "kind": "Actualités",
+    "t": "N° 3573 - Proposition de loi de M. Gérault Verny visant à renforcer les contrôles d'usage de stupéfiants dans l'espace public",
+    "th": "Pénal",
+    "simple": "Un député, M. Gérault Verny, a déposé une proposition de loi numérotée 3573 à l'Assemblée nationale. Son titre indique qu'elle vise à renforcer les contrôles liés à l'usage de stupéfiants dans l'espace public. L'extrait fourni ne contient que ce titre, il n'est donc pas possible de détailler les mesures proposées. Pour connaître le contenu exact du texte, il est conseillé de consulter le document original sur le site de l'Assemblée nationale.",
+    "pro": "Proposition de loi n° 3573, déposée par M. Gérault Verny à l'Assemblée nationale, visant à renforcer les contrôles d'usage de stupéfiants dans l'espace public. La source disponible se limite à l'intitulé du texte et ne comporte ni exposé des motifs, ni dispositif, ni référence à des articles de code. Les modalités précises des contrôles envisagés, les infractions concernées et les éventuelles sanctions ne peuvent donc pas être établies à partir de ce seul extrait. Il convient de se reporter au texte original de la proposition pour en apprécier la portée juridique.",
+    "url": "https://www.assemblee-nationale.fr/17/propositions/pion3573.asp"
   },
   {
     "d": "2026-12-07",
