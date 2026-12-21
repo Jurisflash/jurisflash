@@ -1,5 +1,15 @@
 [
   {
+    "d": "2026-12-21",
+    "s": "BOFiP",
+    "kind": "Actualités",
+    "t": "TVA - Précisions sur les diligences raisonnables des interfaces électroniques facilitatrices permettant de vérifier le lieu d’établissement d’un fournisseur sous-jacent - Rescrit",
+    "th": "Impôts",
+    "simple": "Cette publication du BOFiP concerne la TVA, plus précisément les vérifications que doivent faire certaines plateformes en ligne pour savoir où est établi le fournisseur qui vend réellement un produit ou un service. Il s'agit d'une réponse officielle à une demande de rescrit, c'est-à-dire une prise de position de l'administration sur un cas précis. Le titre ne permet pas de connaître le détail de ces vérifications. Pour en savoir plus, il est recommandé de consulter la publication originale (identifiant ACTU-2026-00180, publiée le 16/12/2026).",
+    "pro": "La publication BOFiP (identifiant ACTU-2026-00180, publiée le 16/12/2026) porte sur la TVA et apporte des précisions sur les diligences raisonnables attendues des interfaces électroniques facilitatrices afin de vérifier le lieu d'établissement d'un fournisseur sous-jacent. Elle prend la forme d'un rescrit. Le titre de la source ne permet pas d'identifier les diligences visées, leur contenu, ni les références légales ou les dispositions commentées. Une analyse technique complète nécessite de consulter le texte intégral de la publication originale.",
+    "url": "https://bofip.impots.gouv.fr/bofip/15242-PGP.html/ACTU-2026-00180"
+  },
+  {
     "d": "2026-12-20",
     "s": "Sénat",
     "kind": "Textes officiels",
@@ -400,6 +410,36 @@
     "url": "https://www.assemblee-nationale.fr/17/cr-cloi/26-27/c2627036.asp"
   },
   {
+    "d": "2026-12-15",
+    "s": "Assemblée nationale",
+    "kind": "Actualités",
+    "t": "N° 3622 - Proposition de loi de M. Jean-Luc Warsmann visant à supprimer l'obligation d'élaboration d'un schéma de cohérence territoriale pour les intercommunalités rurales",
+    "th": "Autres",
+    "simple": "Cette proposition de loi, déposée par M. Jean-Luc Warsmann, vise à supprimer l'obligation de créer un schéma de cohérence territoriale pour les intercommunalités rurales. Le titre est la seule information disponible dans la source fournie, ce qui ne permet pas de détailler son contenu. Pour connaître les modalités précises du texte, il est recommandé de consulter le document original sur le site de l'Assemblée nationale.",
+    "pro": "La proposition de loi n° 3622, présentée par M. Jean-Luc Warsmann, a pour objet de supprimer l'obligation d'élaboration d'un schéma de cohérence territoriale (SCoT) applicable aux intercommunalités rurales. La source ne contient que l'intitulé du texte : elle ne précise ni le dispositif retenu, ni les articles modifiés, ni les éventuelles modalités transitoires. Une analyse juridique complète suppose de consulter le texte intégral et l'exposé des motifs sur le site de l'Assemblée nationale.",
+    "url": "https://www.assemblee-nationale.fr/17/propositions/pion3622.asp"
+  },
+  {
+    "d": "2026-12-15",
+    "s": "Service-Public – Particuliers",
+    "kind": "Actualités",
+    "t": "Dossier médical partagé : quelles nouveautés depuis le 11 décembre 2026 ?",
+    "th": "Santé",
+    "simple": "Depuis le 11 décembre 2026, de nouvelles règles s'appliquent au dossier médical partagé (DMP). Elles concernent l'accès des médecins du travail aux données de santé, la confidentialité de certaines informations médicales et l'envoi des documents à la sortie d'un établissement de santé. Pour le détail de ces règles, il est recommandé de consulter la publication originale de Service-Public.",
+    "pro": "Depuis le 11 décembre 2026, de nouvelles dispositions s'appliquent au dossier médical partagé (DMP). Elles portent sur l'accès des médecins du travail aux données de santé, sur la confidentialité de certaines informations médicales et sur la transmission des documents à la sortie d'un établissement de santé. La source ne mentionne aucune référence juridique (articles, décrets, arrêtés) ; il convient donc de se reporter à la publication originale pour l'analyse des textes applicables.",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19183?xtor=RSS-111"
+  },
+  {
+    "d": "2026-12-15",
+    "s": "Service-Public – Particuliers",
+    "kind": "Actualités",
+    "t": "Pensions alimentaires : la réglementation sur le remboursement des impayés évolue",
+    "th": "Famille",
+    "simple": "Si une pension alimentaire n'est pas versée, une procédure de recouvrement des impayés peut être mise en place. Elle peut passer par un service géré par la Caf et la MSA. Un décret du 8 décembre 2026 a allongé la durée possible pour rembourser les pensions alimentaires impayées recouvrées dans ce cadre. Le texte ne précise pas la nouvelle durée : il est conseillé de consulter la source originale pour ces détails.",
+    "pro": "La publication indique qu'en cas de non-versement d'une pension alimentaire, une procédure de recouvrement des impayés peut être engagée, notamment via un service géré par la Caf et la MSA. Un décret en date du 8 décembre 2026 a allongé la durée possible de remboursement des pensions alimentaires impayées recouvrées dans ce cadre. L'extrait ne précise ni les références du décret, ni la durée applicable, ni les modalités précises de la procédure. Pour ces éléments, il convient de se reporter à la source originale.",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19191?xtor=RSS-111"
+  },
+  {
     "d": "2026-12-14",
     "s": "Sénat",
     "kind": "Textes officiels",
@@ -758,6 +798,16 @@
     "simple": "Nous disposons seulement du titre de la publication : une décision n° 2026-1239 QPC rendue le 10 décembre 2026 par le Conseil constitutionnel. Le texte de la décision n'est pas fourni, donc nous ne pouvons pas dire de quel sujet elle traite ni ce qu'elle décide. Pour connaître le contenu, il est préférable de consulter la publication originale sur le site du Conseil constitutionnel.",
     "pro": "La source fournie se limite au titre « La décision en bref » relatif à la décision n° 2026-1239 QPC du 10 décembre 2026 du Conseil constitutionnel, sans extrait exploitable. La matière concernée, le texte législatif contesté, les dispositions constitutionnelles invoquées et le dispositif de la décision ne peuvent donc pas être identifiés à partir de ce seul élément. Il est recommandé de consulter la publication originale du Conseil constitutionnel pour une analyse fidèle et complète.",
     "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1239-qpc-du-10-decembre-2026"
+  },
+  {
+    "d": "2026-12-10",
+    "s": "Conseil d'État",
+    "kind": "Avis",
+    "t": "Avis sur un projet de loi encadrant l’accès des mineurs aux réseaux sociaux",
+    "th": "Numérique",
+    "simple": "Le Conseil d'État a rendu un avis sur un projet de loi qui encadre l'accès des mineurs aux réseaux sociaux. Le texte fourni ne contient pas de contenu détaillé, il est donc impossible de présenter les mesures prévues. Pour connaître les règles précises, il est recommandé de consulter l'avis original sur le site du Conseil d'État.",
+    "pro": "Le document source est un avis du Conseil d'État sur un projet de loi encadrant l'accès des mineurs aux réseaux sociaux. L'extrait fourni étant vide, aucune disposition du projet, aucun article de référence ni aucun motif de l'avis ne peuvent être identifiés. Il est recommandé de se reporter à la publication originale de l'avis pour une analyse juridique complète.",
+    "url": "http://www.conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-encadrant-l-acces-des-mineurs-aux-reseaux-sociaux"
   },
   {
     "d": "2026-12-09",
