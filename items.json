@@ -1,5 +1,25 @@
 [
   {
+    "d": "2026-12-27",
+    "s": "Sénat",
+    "kind": "Textes officiels",
+    "t": "Élection du président de la République - texte N° 288",
+    "th": "Autres",
+    "simple": "Une proposition de loi organique déposée au Sénat par M. Éric Kerrouche vise à moderniser la manière de voter lors de l'élection du président de la République. Le document source ne précise pas en détail les changements proposés. Pour connaître le contenu exact du texte, il est recommandé de consulter le texte n° 288 sur le site du Sénat.",
+    "pro": "Proposition de loi organique n° 288, déposée au Sénat le 17 décembre 2026 par M. Éric Kerrouche, visant à moderniser les modalités de vote à l'élection du président de la République. L'extrait disponible ne détaille ni les dispositions envisagées, ni les articles visés, ni les références législatives modifiées. Pour l'analyse des modifications proposées, il convient de se reporter au texte intégral de la proposition sur le site du Sénat.",
+    "url": "http://www.senat.fr/leg/ppl26-288.html"
+  },
+  {
+    "d": "2026-12-27",
+    "s": "BOFiP",
+    "kind": "Actualités",
+    "t": "RES - Taxe sur la valeur ajoutée - Régimes d’imposition et obligations déclaratives et comptables - Modalités de paiement de la TVA à l’importation d’un bien temporairement admis en franchise de taxe (carnets ATA) qui demeure définitivement sur le territoire français",
+    "th": "Impôts",
+    "simple": "Cette publication du BOFiP concerne la TVA à payer lorsqu'un bien entré en France en franchise de taxe avec un carnet ATA y reste définitivement. Le bien a d'abord été admis temporairement, sans droits ni taxes. Le texte fourni ne détaille que son titre et son identifiant (BOI-RES-TVA-000280, publié le 23/12/2026). Pour connaître les modalités exactes, il faut consulter la publication originale sur le site du BOFiP.",
+    "pro": "La publication BOI-RES-TVA-000280, publiée le 23/12/2026 au BOFiP, porte sur les modalités de paiement de la TVA à l'importation d'un bien temporairement admis en franchise de taxe sous carnet ATA, lorsque ce bien demeure définitivement sur le territoire français. L'extrait fourni ne comporte que le titre et l'identifiant de la publication, sans développement du dispositif ni référence textuelle. Les éléments techniques (conditions, calcul, obligations déclaratives) ne peuvent donc pas être restitués à partir de cette source. Il convient de se reporter au texte intégral de la publication originale.",
+    "url": "https://bofip.impots.gouv.fr/bofip/15239-PGP.html/identifiant=BOI-RES-TVA-000280-20261223"
+  },
+  {
     "d": "2026-12-25",
     "s": "Sénat",
     "kind": "Rapports",
@@ -3978,25 +3998,5 @@
     "simple": "Le Conseil d'État annonce l'ouverture d'un cycle de conférences sur les politiques publiques face aux drogues. Le texte transmis ne donne pas le détail des contenus, des intervenants ni des dates : pour en savoir plus, consultez la source originale.",
     "pro": "Le communiqué du Conseil d'État annonce seulement l'ouverture d'un nouveau cycle de conférences intitulé « Les politiques publiques face aux drogues », sans extrait exploitable ni précision sur le programme ou les éventuelles réformes évoquées. Le thème « Santé » est retenu à titre indicatif, faute d'éléments suffisants ; il convient de consulter la source originale avant toute exploitation juridique.",
     "url": "http://www.conseil-etat.fr/actualites/le-conseil-d-etat-ouvre-un-nouveau-cycle-de-conferences-sur-les-politiques-publiques-face-aux-drogues"
-  },
-  {
-    "d": "2026-11-13",
-    "s": "Justice Gouv",
-    "kind": "Actualités",
-    "t": "Semaine de la justice restaurative 2026 : découvrez le programme",
-    "th": "Pénal",
-    "simple": "Du 16 au 22 novembre 2026, une semaine internationale consacrée à la justice restaurative est organisée, avec des événements dans toute la France pour les professionnels et le grand public. Le texte source ne détaille pas le contenu de ces événements ; il faut consulter la source originale pour le programme.",
-    "pro": "L'extrait annonce la semaine internationale de la justice restaurative (16 au 22 novembre 2026) et des événements en France à destination des professionnels et du grand public, sans préciser de dispositif juridique, de règle ou de texte applicable. Pour le programme détaillé et les éventuelles évolutions normatives, il convient de consulter la source originale (Justice Gouv).",
-    "url": "https://www.justice.gouv.fr/actualites/actualite/semaine-justice-restaurative-2026-decouvrez-programme"
-  },
-  {
-    "d": "2026-11-13",
-    "s": "Conseil constitutionnel",
-    "kind": "Actualités",
-    "t": "La décision en bref : décision n° 2026-1232 QPC du 13 novembre 2026",
-    "th": "Autres",
-    "simple": "L'extrait fourni est vide, donc le contenu de la décision n° 2026-1232 QPC du 13 novembre 2026 ne peut pas être résumé. Il faut consulter la décision originale sur le site du Conseil constitutionnel.",
-    "pro": "L'extrait transmis ne comporte aucun élément sur le dispositif, les motifs ni les normes contrôlées de la décision n° 2026-1232 QPC du 13 novembre 2026, de sorte que la matière et la portée de la décision ne peuvent être déterminées ; il convient de se reporter à la décision originale publiée par le Conseil constitutionnel avant toute analyse.",
-    "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-1232-qpc-du-13-novembre-2026"
   }
 ]
