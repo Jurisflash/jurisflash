@@ -20,6 +20,16 @@
     "url": "http://www.senat.fr/leg/ppl26-022.html"
   },
   {
+    "d": "2026-12-28",
+    "s": "Conseil constitutionnel – Actualités QPC",
+    "kind": "Actualités",
+    "t": "Ouverture de la 17e édition du Concours Georges Vedel de la meilleure plaidoirie de QPC",
+    "th": "Autres",
+    "simple": "Le Conseil constitutionnel annonce l'ouverture de la 17e édition du concours Georges Vedel. Ce concours récompense les deux meilleures plaidoiries sur une question prioritaire de constitutionnalité (QPC). La publication ne donne pas davantage de détails, comme les modalités de participation ou les dates. Pour plus d'informations, il est conseillé de consulter la source originale.",
+    "pro": "La publication du Conseil constitutionnel annonce l'ouverture de la 17e édition du Concours Georges Vedel de la meilleure plaidoirie de QPC. Le concours vise à récompenser les deux meilleures plaidoiries portant sur une question prioritaire de constitutionnalité. Le document ne précise ni le règlement, ni les modalités d'inscription, ni les références juridiques applicables. Pour toute information complémentaire, il convient de se reporter à la source originale.",
+    "url": "https://qpc360.conseil-constitutionnel.fr/actualites/ouverture-17e-edition-concours-georges-vedel-meilleure-plaidoirie-qpc"
+  },
+  {
     "d": "2026-12-27",
     "s": "Sénat",
     "kind": "Textes officiels",
@@ -3988,15 +3998,5 @@
     "simple": "Vous avez transmis le titre et le numéro d'une décision du Conseil constitutionnel (n° 2026-1233 QPC du 20 novembre 2026), mais le texte de la décision n'était pas fourni. Il n'est donc pas possible de dire de quel sujet elle traite ni quelle est sa portée. Pour connaître le contenu exact de cette décision, veuillez consulter la source originale sur le site du Conseil constitutionnel.",
     "pro": "La source transmise ne comporte que l'intitulé de la décision n° 2026-1233 QPC du 20 novembre 2026 du Conseil constitutionnel, sans extrait ni motivation. Aucun élément relatif à la question prioritaire de constitutionnalité, aux dispositions législatives contestées, aux griefs invoqués ou au dispositif de la décision ne peut être restitué. La matière concernée n'ayant pu être identifiée, la rubrique « Autres » a été retenue par défaut. Il est recommandé de se reporter à la version originale de la décision pour en établir une synthèse fidèle.",
     "url": "https://www.conseil-constitutionnel.fr/decision/2026/20261233QPC.htm"
-  },
-  {
-    "d": "2026-11-17",
-    "s": "Conseil d'État",
-    "kind": "Jurisprudence",
-    "t": "Analyses du Tribunal des conflits d’octobre 2026",
-    "th": "Autres",
-    "simple": "Le texte fourni ne contient pas d'extrait exploitable : impossible de savoir quelle décision du Tribunal des conflits est concernée. Pour en comprendre la portée, consultez la source originale sur le site du Conseil d'État.",
-    "pro": "L'extrait communiqué étant vide, aucune analyse de la décision du Tribunal des conflits (octobre 2026) ne peut être faite à partir de ce seul titre ; la matière, les faits, le raisonnement et la portée restent non vérifiés. Il convient de consulter la source originale du Conseil d'État avant toute exploitation.",
-    "url": "http://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-tribunal-des-conflits-d-octobre-2026"
   }
 ]
